@@ -1,0 +1,3110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Praneel's 62-day placement prep battle plan for LNMIIT Jaipur — targeting 14+ LPA companies, June–July 2026."/>
+<meta name="theme-color" content="#080c12"/>
+<title>Praneel's Interview Prep — June & July 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@300;400;500;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --bg: #080c12;
+    --bg2: #0d1219;
+    --bg3: #111820;
+    --border: #1e2d3d;
+    --text: #c8d8e8;
+    --muted: #5a7a95;
+    --blue: #00aaff;
+    --green: #00e87a;
+    --orange: #ff7c1e;
+    --red: #ff3355;
+    --yellow: #ffd000;
+    --purple: #c084fc;
+    --elite: #ff3355;
+    --hard: #ff7c1e;
+    --medium-hard: #ffd000;
+    --medium: #00e87a;
+    --domain: #c084fc;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  /* HEADER */
+  .header {
+    background: linear-gradient(135deg, #0a1628 0%, #080c12 60%);
+    border-bottom: 2px solid var(--blue);
+    padding: 40px 48px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,170,255,0.08) 0%, transparent 70%);
+  }
+  .header-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--blue);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .header h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    letter-spacing: 2px;
+    line-height: 1;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+  .header h1 span { color: var(--blue); }
+  .header-sub {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 10px;
+  }
+  .header-stats {
+    display: flex;
+    gap: 32px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+  }
+  .hstat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .hstat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 30px;
+    color: var(--blue);
+  }
+  .hstat-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  /* LAYOUT */
+  .layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    min-height: 100vh;
+  }
+  /* SIDEBAR */
+  .sidebar {
+    background: var(--bg2);
+    border-right: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    padding: 24px 0;
+  }
+  .sidebar::-webkit-scrollbar { width: 4px; }
+  .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+  .sidebar-section-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--muted);
+    text-transform: uppercase;
+    padding: 12px 20px 6px;
+  }
+  .sidebar a {
+    display: block;
+    padding: 7px 20px;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    border-left: 2px solid transparent;
+    transition: all 0.15s;
+  }
+  .sidebar a:hover { color: var(--text); border-left-color: var(--blue); background: rgba(0,170,255,0.04); }
+  .sidebar a.phase-link {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--blue);
+    padding-top: 10px;
+    font-weight: 700;
+  }
+  /* MAIN */
+  .main { padding: 40px 48px; max-width: 1000px; }
+  /* SECTION HEADERS */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 48px 0 24px;
+  }
+  .section-header:first-child { margin-top: 0; }
+  .section-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 2px;
+    font-weight: 700;
+  }
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: #fff;
+  }
+  /* COMPANY TABLE */
+  .company-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .company-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 16px;
+    border-left-width: 3px;
+  }
+  .company-card.tier-elite { border-left-color: var(--elite); }
+  .company-card.tier-hard { border-left-color: var(--hard); }
+  .company-card.tier-mh { border-left-color: var(--medium-hard); }
+  .company-card.tier-medium { border-left-color: var(--medium); }
+  .company-card.tier-domain { border-left-color: var(--domain); }
+  .cc-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 8px;
+  }
+  .cc-name {
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+  }
+  .cc-ctc {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--green);
+    font-weight: 700;
+  }
+  .cc-tier {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .tier-elite .cc-tier { color: var(--elite); }
+  .tier-hard .cc-tier { color: var(--hard); }
+  .tier-mh .cc-tier { color: var(--medium-hard); }
+  .tier-medium .cc-tier { color: var(--medium); }
+  .tier-domain .cc-tier { color: var(--domain); }
+  .cc-details {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .cc-details strong { color: var(--text); }
+  /* LEGEND */
+  .legend {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    padding: 14px 18px;
+    border-radius: 6px;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+  }
+  .legend-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  /* STRATEGY BOX */
+  .strategy-box {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+  }
+  .strategy-box h3 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 12px;
+  }
+  .strategy-box ul {
+    padding-left: 18px;
+    line-height: 2;
+    font-size: 13px;
+    color: var(--text);
+  }
+  .strategy-box ul li span { color: var(--green); font-weight: 600; }
+  /* PHASE BANNER */
+  .phase-banner {
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin: 36px 0 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .phase-banner::after {
+    content: attr(data-phase);
+    position: absolute;
+    right: -10px; top: -20px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 100px;
+    color: rgba(255,255,255,0.04);
+    letter-spacing: 0;
+    pointer-events: none;
+  }
+  .phase-1 { background: linear-gradient(135deg, rgba(0,170,255,0.12), rgba(0,170,255,0.04)); border: 1px solid rgba(0,170,255,0.25); }
+  .phase-2 { background: linear-gradient(135deg, rgba(0,232,122,0.12), rgba(0,232,122,0.04)); border: 1px solid rgba(0,232,122,0.25); }
+  .phase-3 { background: linear-gradient(135deg, rgba(255,124,30,0.12), rgba(255,124,30,0.04)); border: 1px solid rgba(255,124,30,0.25); }
+  .phase-4 { background: linear-gradient(135deg, rgba(255,51,85,0.12), rgba(255,51,85,0.04)); border: 1px solid rgba(255,51,85,0.25); }
+  .phase-banner .phase-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .phase-1 .phase-label { color: var(--blue); }
+  .phase-2 .phase-label { color: var(--green); }
+  .phase-3 .phase-label { color: var(--orange); }
+  .phase-4 .phase-label { color: var(--red); }
+  .phase-banner h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    letter-spacing: 1px;
+    color: #fff;
+  }
+  .phase-banner p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+  /* WEEK HEADER */
+  .week-header {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+    margin: 24px 0 12px;
+  }
+  /* DAY CARD */
+  .day-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+  .day-card:hover { border-color: rgba(0,170,255,0.3); }
+  .day-card.mock { border-color: rgba(255,51,85,0.3); }
+  .day-card.revision { border-color: rgba(255,208,0,0.3); }
+  .day-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 18px;
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+  }
+  .day-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    line-height: 1;
+    color: var(--blue);
+    min-width: 28px;
+  }
+  .day-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    min-width: 100px;
+  }
+  .day-topic {
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+    flex: 1;
+  }
+  .day-tags {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border-radius: 2px;
+    background: rgba(0,170,255,0.1);
+    color: var(--blue);
+    border: 1px solid rgba(0,170,255,0.2);
+  }
+  .tag.t-hard { background: rgba(255,51,85,0.1); color: var(--red); border-color: rgba(255,51,85,0.2); }
+  .tag.t-mock { background: rgba(255,51,85,0.15); color: var(--red); border-color: var(--red); }
+  .tag.t-rev { background: rgba(255,208,0,0.1); color: var(--yellow); border-color: rgba(255,208,0,0.2); }
+  .tag.t-fund { background: rgba(192,132,252,0.1); color: var(--purple); border-color: rgba(192,132,252,0.2); }
+  .tag.t-green { background: rgba(0,232,122,0.1); color: var(--green); border-color: rgba(0,232,122,0.2); }
+  .expand-icon {
+    font-size: 16px;
+    color: var(--muted);
+    transition: transform 0.2s;
+  }
+  .day-body {
+    display: none;
+    padding: 0 18px 18px;
+    border-top: 1px solid var(--border);
+  }
+  .day-body.open { display: block; }
+  .expand-icon.open { transform: rotate(180deg); }
+  .day-section {
+    margin-top: 14px;
+  }
+  .day-section-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--border);
+  }
+  .concept-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .concept-list li {
+    font-size: 13px;
+    color: var(--text);
+    padding-left: 16px;
+    position: relative;
+  }
+  .concept-list li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--blue);
+    font-size: 11px;
+  }
+  .problem-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .problem-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    background: rgba(0,0,0,0.2);
+    border-radius: 4px;
+    padding: 7px 12px;
+    border: 1px solid var(--border);
+  }
+  .problem-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    min-width: 36px;
+  }
+  .problem-name {
+    color: var(--text);
+    flex: 1;
+    font-size: 13px;
+  }
+  .problem-diff {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 2px 6px;
+    border-radius: 2px;
+    font-weight: 700;
+  }
+  .diff-E { background: rgba(0,232,122,0.12); color: var(--green); }
+  .diff-M { background: rgba(255,208,0,0.12); color: var(--yellow); }
+  .diff-H { background: rgba(255,51,85,0.12); color: var(--red); }
+  .day-insight {
+    margin-top: 14px;
+    background: rgba(0,170,255,0.06);
+    border: 1px solid rgba(0,170,255,0.15);
+    border-radius: 4px;
+    padding: 10px 14px;
+    font-size: 12px;
+    color: var(--text);
+    line-height: 1.7;
+  }
+  .day-insight strong {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--blue);
+    display: block;
+    margin-bottom: 4px;
+  }
+  .mock-box {
+    background: rgba(255,51,85,0.06);
+    border: 1px solid rgba(255,51,85,0.2);
+    border-radius: 4px;
+    padding: 14px;
+    margin-top: 14px;
+  }
+  .mock-box strong {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--red);
+    display: block;
+    margin-bottom: 8px;
+  }
+  .mock-box ul {
+    padding-left: 16px;
+    font-size: 13px;
+    color: var(--text);
+    line-height: 1.9;
+  }
+  .time-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .time-block {
+    background: rgba(0,0,0,0.2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+  .time-block .tb-time {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--blue);
+    margin-bottom: 4px;
+  }
+  .time-block .tb-task { color: var(--text); }
+  /* DIVIDER */
+  .divider { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+  /* SCROLLBAR */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+  /* ===== PROGRESS TRACKER ===== */
+  .progress-panel {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin: 24px 0 0;
+  }
+  .progress-panel-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .progress-panel-title::before {
+    content: '';
+    display: inline-block;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+  .progress-overall {
+    margin-bottom: 16px;
+  }
+  .progress-bar-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  .progress-bar-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+    min-width: 90px;
+  }
+  .progress-bar-track {
+    flex: 1;
+    height: 6px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    border-radius: 3px;
+    transition: width 0.4s cubic-bezier(0.4,0,0.2,1);
+    background: linear-gradient(90deg, var(--blue), var(--green));
+  }
+  .progress-bar-fill.phase-1-fill { background: linear-gradient(90deg, #0066cc, var(--blue)); }
+  .progress-bar-fill.phase-2-fill { background: linear-gradient(90deg, #00994d, var(--green)); }
+  .progress-bar-fill.phase-3-fill { background: linear-gradient(90deg, #cc5200, var(--orange)); }
+  .progress-bar-fill.phase-4-fill { background: linear-gradient(90deg, #cc0022, var(--red)); }
+  .progress-bar-pct {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 16px;
+    color: var(--blue);
+    min-width: 36px;
+    text-align: right;
+  }
+  .progress-phases {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .phase-stat {
+    background: rgba(0,0,0,0.2);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 12px;
+    text-align: center;
+  }
+  .phase-stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    line-height: 1;
+    margin-bottom: 2px;
+  }
+  .phase-stat-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .ps1 .phase-stat-num { color: var(--blue); }
+  .ps2 .phase-stat-num { color: var(--green); }
+  .ps3 .phase-stat-num { color: var(--orange); }
+  .ps4 .phase-stat-num { color: var(--red); }
+
+  /* ===== SIDEBAR PROGRESS ===== */
+  .sidebar-progress {
+    padding: 14px 16px;
+    margin: 8px 12px 4px;
+    background: rgba(0,170,255,0.05);
+    border: 1px solid rgba(0,170,255,0.15);
+    border-radius: 6px;
+  }
+  .sp-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 8px;
+  }
+  .sp-bar-track {
+    height: 5px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 6px;
+  }
+  .sp-bar-fill {
+    height: 100%;
+    border-radius: 3px;
+    background: linear-gradient(90deg, var(--blue), var(--green));
+    transition: width 0.4s ease;
+  }
+  .sp-stats {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+  }
+  .sp-stats span { color: var(--green); font-weight: 700; }
+
+  /* ===== CHECKBOXES ===== */
+  .problem-checkbox {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 1.5px solid var(--border);
+    border-radius: 3px;
+    cursor: pointer;
+    flex-shrink: 0;
+    position: relative;
+    transition: all 0.15s;
+    background: transparent;
+    margin-right: 2px;
+  }
+  .problem-checkbox:hover {
+    border-color: var(--blue);
+    background: rgba(0,170,255,0.08);
+  }
+  .problem-checkbox:checked {
+    background: var(--green);
+    border-color: var(--green);
+  }
+  .problem-checkbox:checked::after {
+    content: '';
+    position: absolute;
+    left: 4px; top: 1.5px;
+    width: 5px; height: 9px;
+    border: 2px solid #080c12;
+    border-top: none;
+    border-left: none;
+    transform: rotate(45deg);
+  }
+  .problem-item.solved {
+    opacity: 0.55;
+  }
+  .problem-item.solved .problem-name {
+    text-decoration: line-through;
+    color: var(--muted);
+  }
+
+  /* Day done checkbox */
+  .day-done-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+    cursor: pointer;
+    padding: 8px 18px 14px;
+    transition: color 0.15s;
+    user-select: none;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: left;
+  }
+  .day-done-btn:hover { color: var(--green); }
+  .day-done-btn .day-done-check {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px; height: 14px;
+    border: 1.5px solid currentColor;
+    border-radius: 3px;
+    flex-shrink: 0;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.15s;
+    background: transparent;
+    pointer-events: none;
+  }
+  .day-done-btn.done { color: var(--green); }
+  .day-done-btn.done .day-done-check {
+    background: var(--green);
+    border-color: var(--green);
+  }
+  .day-done-btn.done .day-done-check::after {
+    content: '';
+    position: absolute;
+    left: 3px; top: 1px;
+    width: 4px; height: 8px;
+    border: 2px solid #080c12;
+    border-top: none;
+    border-left: none;
+    transform: rotate(45deg);
+  }
+  .day-card.day-completed {
+    border-color: rgba(0,232,122,0.35);
+  }
+  .day-card.day-completed .day-num {
+    color: var(--green);
+  }
+
+  /* MOBILE */
+  @media (max-width: 768px) {
+    .layout { grid-template-columns: 1fr; }
+    .sidebar { display: none; }
+    .main { padding: 20px; }
+    .header { padding: 24px 20px; }
+    .header h1 { font-size: 36px; }
+    .company-grid { grid-template-columns: 1fr; }
+    .time-grid { grid-template-columns: 1fr; }
+    .progress-phases { grid-template-columns: repeat(2,1fr); }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-label">// Interview Preparation Battle Plan</div>
+  <h1>PRANEEL <span>DEV</span> — PLACEMENT PREP</h1>
+  <div class="header-sub">JUNE 1 → JULY 31, 2026 &nbsp;|&nbsp; LNMIIT JAIPUR &nbsp;|&nbsp; TARGET: 14+ LPA COMPANIES</div>
+  <div class="header-stats">
+    <div class="hstat"><div class="hstat-num">62</div><div class="hstat-label">Training Days</div></div>
+    <div class="hstat"><div class="hstat-num">32</div><div class="hstat-label">Target Companies</div></div>
+    <div class="hstat"><div class="hstat-num">4</div><div class="hstat-label">Phases</div></div>
+    <div class="hstat"><div class="hstat-num" id="total-problems-stat">200+</div><div class="hstat-label">Problems to Solve</div></div>
+    <div class="hstat"><div class="hstat-num">8</div><div class="hstat-label">Mock OAs</div></div>
+  </div>
+
+  <!-- Progress Panel -->
+  <div class="progress-panel">
+    <div class="progress-panel-title">Overall Progress</div>
+    <div class="progress-overall">
+      <div class="progress-bar-row">
+        <div class="progress-bar-label">Problems</div>
+        <div class="progress-bar-track">
+          <div class="progress-bar-fill" id="bar-problems" style="width:0%"></div>
+        </div>
+        <div class="progress-bar-pct" id="pct-problems">0%</div>
+      </div>
+      <div class="progress-bar-row">
+        <div class="progress-bar-label">Days Done</div>
+        <div class="progress-bar-track">
+          <div class="progress-bar-fill" id="bar-days" style="width:0%"></div>
+        </div>
+        <div class="progress-bar-pct" id="pct-days">0%</div>
+      </div>
+    </div>
+    <div class="progress-phases">
+      <div class="phase-stat ps1">
+        <div class="phase-stat-num" id="ps1-num">0%</div>
+        <div class="phase-stat-label">Phase 1<br>Foundation</div>
+      </div>
+      <div class="phase-stat ps2">
+        <div class="phase-stat-num" id="ps2-num">0%</div>
+        <div class="phase-stat-label">Phase 2<br>Core DS</div>
+      </div>
+      <div class="phase-stat ps3">
+        <div class="phase-stat-num" id="ps3-num">0%</div>
+        <div class="phase-stat-label">Phase 3<br>Advanced</div>
+      </div>
+      <div class="phase-stat ps4">
+        <div class="phase-stat-num" id="ps4-num">0%</div>
+        <div class="phase-stat-label">Phase 4<br>Finals</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+<nav class="sidebar">
+  <div class="sidebar-section-title">Navigate</div>
+
+  <!-- Sidebar Mini Progress -->
+  <div class="sidebar-progress">
+    <div class="sp-title">Progress</div>
+    <div class="sp-bar-track"><div class="sp-bar-fill" id="sp-bar" style="width:0%"></div></div>
+    <div class="sp-stats"><span id="sp-solved">0</span>&nbsp;solved&nbsp;/&nbsp;<span id="sp-total">0</span>&nbsp;total</div>
+  </div>
+
+  <a href="#intel">Company Intel</a>
+  <a href="#strategy">Prep Strategy</a>
+  <a class="phase-link" href="#phase1">Phase 1 — Foundation</a>
+  <a href="#w1">Week 1: Arrays &amp; Strings</a>
+  <a href="#w2">Week 2: Binary Search &amp; Hash</a>
+  <a class="phase-link" href="#phase2">Phase 2 — Core DS</a>
+  <a href="#w3">Week 3: Lists &amp; Stacks</a>
+  <a href="#w4">Week 4: Trees &amp; Heaps</a>
+  <a class="phase-link" href="#phase3">Phase 3 — Advanced</a>
+  <a href="#w5">Week 5: Graphs</a>
+  <a href="#w6">Week 6: DP</a>
+  <a class="phase-link" href="#phase4">Phase 4 — Finals</a>
+  <a href="#w7">Week 7: Greedy + CS Fund.</a>
+  <a href="#w8">Week 8: Company Specific</a>
+</nav>
+
+<main class="main">
+
+<!-- ===== COMPANY INTEL ===== -->
+<div id="intel">
+  <div class="section-header">
+    <div class="section-tag" style="background:rgba(0,170,255,0.1);color:var(--blue);border:1px solid rgba(0,170,255,0.2);">01</div>
+    <div class="section-title">COMPANY INTEL — OA DIFFICULTY MAP</div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:var(--elite)"></div><span style="color:var(--elite)">🔴 ELITE</span> — Hard/Very Hard DSA</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--hard)"></div><span style="color:var(--hard)">🟠 HARD</span> — Medium-Hard DSA</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--medium-hard)"></div><span style="color:var(--medium-hard)">🟡 MED-HARD</span> — Solid Medium DSA</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--medium)"></div><span style="color:var(--medium)">🟢 MEDIUM</span> — Medium DSA</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--domain)"></div><span style="color:var(--domain)">🟣 DOMAIN</span> — SQL / Analytical / ML</div>
+  </div>
+
+  <div class="company-grid">
+
+    <div class="company-card tier-elite">
+      <div class="cc-top"><div class="cc-name">DEShaw</div><div class="cc-ctc">₹59.30 LPA</div></div>
+      <div class="cc-tier">🔴 ELITE TIER</div>
+      <div class="cc-details"><strong>OA:</strong> HackerRank · 2 DSA (1M + 1H) + 20 MCQs (OS/DBMS/OOP) + 6 Aptitude<br><strong>Pattern:</strong> DP (mandatory), Graphs, Monotonic Stack, Puzzles<br><strong>Interview:</strong> CS depth — OS, DBMS, OOP; puzzles from InterviewBit<br><strong>Key:</strong> Must solve AT LEAST 1.5 DSA Qs to clear</div>
+    </div>
+
+    <div class="company-card tier-elite">
+      <div class="cc-top"><div class="cc-name">Media.net (SDE)</div><div class="cc-ctc">₹39.30 LPA</div></div>
+      <div class="cc-tier">🔴 ELITE TIER</div>
+      <div class="cc-details"><strong>OA:</strong> Custom platform · 3 questions · 90 mins<br><strong>Pattern:</strong> Binary Search, DP + Bitmask, Bit Manipulation/Greedy<br><strong>Interview:</strong> Hard Graph problems, CS fundamentals<br><strong>Key:</strong> Very competitive; brute force won't pass test cases</div>
+    </div>
+
+    <div class="company-card tier-elite">
+      <div class="cc-top"><div class="cc-name">Flexport</div><div class="cc-ctc">₹63.00 LPA</div></div>
+      <div class="cc-tier">🔴 ELITE TIER</div>
+      <div class="cc-details"><strong>OA:</strong> 4 problems in 120 mins — 3 DSA + 1 REST API<br><strong>Pattern:</strong> Greedy/Arrays, Interval Scheduling, Graph (cycle+BFS), REST API calls<br><strong>Interview:</strong> Medium-Hard LC, System Design basics, Recursion/Backtracking<br><strong>Key:</strong> REST API problem is unique — practice Postman/fetch</div>
+    </div>
+
+    <div class="company-card tier-elite">
+      <div class="cc-top"><div class="cc-name">Samsung Noida + R&D</div><div class="cc-ctc">₹15.50 LPA</div></div>
+      <div class="cc-tier">🔴 ELITE TIER (different format)</div>
+      <div class="cc-details"><strong>OA:</strong> 1 HARD problem in 3 HOURS · Must pass ALL 10 test cases<br><strong>Pattern:</strong> Recursion + Backtracking + Graphs (BFS/DFS/coloring) · fixed question bank<br><strong>Interview:</strong> Projects, DSA (med), Puzzles<br><strong>Key:</strong> Practice the Samsung question bank on GitHub (s-kachroo/SamsungPractice)</div>
+    </div>
+
+    <div class="company-card tier-elite">
+      <div class="cc-top"><div class="cc-name">Triology</div><div class="cc-ctc">₹32.50 LPA</div></div>
+      <div class="cc-tier">🔴 ELITE TIER</div>
+      <div class="cc-details"><strong>OA:</strong> Directi-style · Hard competitive programming problems<br><strong>Pattern:</strong> Advanced DP, Graph theory, Number Theory, String algorithms<br><strong>Interview:</strong> Extremely rigorous technical + CS fundamentals<br><strong>Key:</strong> Closest to competitive programming; aim for Codeforces Div 2 C/D level</div>
+    </div>
+
+    <div class="company-card tier-hard">
+      <div class="cc-top"><div class="cc-name">Sprinklr</div><div class="cc-ctc">₹18.00 LPA</div></div>
+      <div class="cc-tier">🟠 HARD TIER</div>
+      <div class="cc-details"><strong>OA:</strong> 3 problems · Medium + Hard DP · Graph problems · String transformations<br><strong>Pattern:</strong> Edge problems, Tree DP, Graph splitting<br><strong>Interview:</strong> 2 DSA Qs (Med + Hard DP); interviewer checks working code<br><strong>Key:</strong> DP is heavily tested; practice all classic DP patterns</div>
+    </div>
+
+    <div class="company-card tier-hard">
+      <div class="cc-top"><div class="cc-name">Flipkart</div><div class="cc-ctc">₹19.05 LPA</div></div>
+      <div class="cc-tier">🟠 HARD TIER</div>
+      <div class="cc-details"><strong>OA:</strong> HackerRank · 3 DSA (Med-Hard) · 90 mins<br><strong>Pattern:</strong> Arrays, Strings, Graphs, DP, Kadane variants<br><strong>Interview:</strong> 2 Tech rounds + Machine Coding + HR<br><strong>Key:</strong> Machine coding round — LLD; practice designing classes</div>
+    </div>
+
+    <div class="company-card tier-hard">
+      <div class="cc-top"><div class="cc-name">Wayfair</div><div class="cc-ctc">₹28.00 LPA</div></div>
+      <div class="cc-tier">🟠 HARD TIER</div>
+      <div class="cc-details"><strong>OA:</strong> Medium-Hard LC problems · System design context<br><strong>Pattern:</strong> Graphs, DP, OOP design, Data structures<br><strong>Interview:</strong> Coding + System design + behavioral<br><strong>Key:</strong> Strong OOP and clean code expected</div>
+    </div>
+
+    <div class="company-card tier-hard">
+      <div class="cc-top"><div class="cc-name">MakeMyTrip</div><div class="cc-ctc">₹22.00 LPA</div></div>
+      <div class="cc-tier">🟠 HARD TIER</div>
+      <div class="cc-details"><strong>OA:</strong> Codeforces-style · Array queries, product queries, prefix problems<br><strong>Pattern:</strong> Segment trees, range queries, modular arithmetic<br><strong>Interview:</strong> DSA + Java-specific OOP concepts<br><strong>Key:</strong> Queries with large constraints — optimize to O(nlogn)</div>
+    </div>
+
+    <div class="company-card tier-hard">
+      <div class="cc-top"><div class="cc-name">Park+</div><div class="cc-ctc">₹30.00 LPA</div></div>
+      <div class="cc-tier">🟠 HARD TIER</div>
+      <div class="cc-details"><strong>OA:</strong> Backend SDE role · Medium-Hard DSA<br><strong>Pattern:</strong> System design, API design, Java/Spring boot questions<br><strong>Interview:</strong> Spring Boot, REST APIs, DB design, DSA<br><strong>Key:</strong> Your Spring Boot background is a direct advantage here</div>
+    </div>
+
+    <div class="company-card tier-mh">
+      <div class="cc-top"><div class="cc-name">BNY Mellon</div><div class="cc-ctc">₹22.00 LPA</div></div>
+      <div class="cc-tier">🟡 MEDIUM-HARD</div>
+      <div class="cc-details"><strong>OA:</strong> HackerEarth · 4 problems (1E + 2M + 1H) · 2 hours<br><strong>Pattern:</strong> Graphs (easy+hard), Trees (med), Arrays (med)<br><strong>Interview:</strong> SQL queries, OOP design, Comparator, Puzzles, CS fundamentals<br><strong>Key:</strong> Speed matters — solving all 4 fast increases shortlisting odds</div>
+    </div>
+
+    <div class="company-card tier-mh">
+      <div class="cc-top"><div class="cc-name">Tekion</div><div class="cc-ctc">₹21.00 LPA</div></div>
+      <div class="cc-tier">🟡 MEDIUM-HARD</div>
+      <div class="cc-details"><strong>OA:</strong> HackerEarth · 2 coding + 8 MCQs · 75 mins<br><strong>Pattern:</strong> Binary search (split array), Jump game (DP/Greedy), MCQs on DBMS/OS/OOP in Java<br><strong>Interview:</strong> Trapping Rainwater, LLD (OOP design), Java-specific<br><strong>Key:</strong> MCQs are in Java — revise Java OOP specifics</div>
+    </div>
+
+    <div class="company-card tier-mh">
+      <div class="cc-top"><div class="cc-name">AMD</div><div class="cc-ctc">₹26.10 LPA</div></div>
+      <div class="cc-tier">🟡 MEDIUM-HARD</div>
+      <div class="cc-details"><strong>OA:</strong> Mixed — software + hardware topics · Medium DSA<br><strong>Pattern:</strong> Computer architecture basics, OS, Medium DSA<br><strong>Interview:</strong> CS fundamentals heavy + projects<br><strong>Key:</strong> OS and computer architecture knowledge matters</div>
+    </div>
+
+    <div class="company-card tier-mh">
+      <div class="cc-top"><div class="cc-name">GoDaddy</div><div class="cc-ctc">₹46.00 LPA</div></div>
+      <div class="cc-tier">🟡 MEDIUM-HARD</div>
+      <div class="cc-details"><strong>OA:</strong> Medium LC style · Web-focused questions<br><strong>Pattern:</strong> Medium DSA + System design concepts<br><strong>Interview:</strong> Full-stack knowledge, APIs, behavioral<br><strong>Key:</strong> Your Spring Boot + REST API background is a plus</div>
+    </div>
+
+    <div class="company-card tier-medium">
+      <div class="cc-top"><div class="cc-name">Eatclub / TITAN.email</div><div class="cc-ctc">₹22–25 LPA</div></div>
+      <div class="cc-tier">🟢 MEDIUM TIER</div>
+      <div class="cc-details"><strong>OA:</strong> 2-3 Medium LC problems · Standard patterns<br><strong>Pattern:</strong> Arrays, Strings, Basic Graph/Tree, Hashing<br><strong>Interview:</strong> Projects, CS fundamentals, Medium DSA<br><strong>Key:</strong> Clean code + explaining thought process well</div>
+    </div>
+
+    <div class="company-card tier-medium">
+      <div class="cc-top"><div class="cc-name">Whatfix / Addverb / ION</div><div class="cc-ctc">₹16–17.30 LPA</div></div>
+      <div class="cc-tier">🟢 MEDIUM TIER</div>
+      <div class="cc-details"><strong>OA:</strong> 2 Medium problems · Accessible to well-prepared candidates<br><strong>Pattern:</strong> Standard LC medium — Arrays, DP, Graphs<br><strong>Interview:</strong> Resume-based + 1-2 DSA questions<br><strong>Key:</strong> Consistent fundamentals are enough to clear</div>
+    </div>
+
+    <div class="company-card tier-medium">
+      <div class="cc-top"><div class="cc-name">HSBC / Unicommerce / Kickdrum</div><div class="cc-ctc">₹15–16.43 LPA</div></div>
+      <div class="cc-tier">🟢 MEDIUM TIER</div>
+      <div class="cc-details"><strong>OA:</strong> Medium level · Moderate difficulty<br><strong>Pattern:</strong> Arrays, Strings, Recursion, Basic DP<br><strong>Interview:</strong> Behavioral heavy + medium DSA + projects<br><strong>Key:</strong> Communication + projects matter as much as DSA here</div>
+    </div>
+
+    <div class="company-card tier-domain">
+      <div class="cc-top"><div class="cc-name">ZS Associates (DAA/BA)</div><div class="cc-ctc">₹14.15 LPA</div></div>
+      <div class="cc-tier">🟣 DOMAIN — DATA & ANALYTICS</div>
+      <div class="cc-details"><strong>OA:</strong> Analytics + Case Study + SQL + Quantitative<br><strong>Pattern:</strong> Data interpretation, case analysis, SQL queries<br><strong>Interview:</strong> Case studies, data scenarios, behavioral<br><strong>Key:</strong> Python data analysis + SQL skills needed; not just DSA</div>
+    </div>
+
+    <div class="company-card tier-domain">
+      <div class="cc-top"><div class="cc-name">Schlumberger / ProcDNA / OYO</div><div class="cc-ctc">₹14–16.74 LPA</div></div>
+      <div class="cc-tier">🟣 DOMAIN — SQL / ANALYST</div>
+      <div class="cc-details"><strong>OA:</strong> SQL + Data analysis + Aptitude<br><strong>Pattern:</strong> SQL joins/aggregation, business analytics, Excel-like analysis<br><strong>Interview:</strong> Domain knowledge + communication<br><strong>Key:</strong> SQL intermediate–advanced level; practice HackerRank SQL track</div>
+    </div>
+
+    <div class="company-card tier-medium">
+      <div class="cc-top"><div class="cc-name">ShodhAI / Curiflow / MAVQ</div><div class="cc-ctc">₹14–15 LPA</div></div>
+      <div class="cc-tier">🟢 MEDIUM + SYSTEM DESIGN</div>
+      <div class="cc-details"><strong>OA:</strong> Mix of DSA + ML concepts (ShodhAI) / Frontend (Curiflow)<br><strong>Pattern:</strong> Medium DSA, some system/API design<br><strong>Interview:</strong> Role-specific (ML basics for ShodhAI, React for Curiflow)<br><strong>Key:</strong> ShodhAI: brush up ML basics (overfitting, neural nets); Curiflow: React + DSA</div>
+    </div>
+
+    <div class="company-card tier-mh">
+      <div class="cc-top"><div class="cc-name">Media.net (SRE)</div><div class="cc-ctc">₹14.50 LPA</div></div>
+      <div class="cc-tier">🟡 MEDIUM-HARD + SRE</div>
+      <div class="cc-details"><strong>OA:</strong> Same hard OA format as SDE Media.net<br><strong>Pattern:</strong> Same DSA + Systems reliability concepts<br><strong>Interview:</strong> SRE concepts (monitoring, alerting, on-call), DSA<br><strong>Key:</strong> AWS experience (from your resume) is directly relevant here</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===== STRATEGY ===== -->
+<hr class="divider"/>
+<div id="strategy">
+  <div class="section-header">
+    <div class="section-tag" style="background:rgba(0,232,122,0.1);color:var(--green);border:1px solid rgba(0,232,122,0.2);">02</div>
+    <div class="section-title">PREPARATION STRATEGY</div>
+  </div>
+
+  <div class="strategy-box">
+    <h3>Daily Schedule Template (Weekdays)</h3>
+    <div class="time-grid">
+      <div class="time-block">
+        <div class="tb-time">⏰ 7:00–9:00 AM</div>
+        <div class="tb-task">Learn the day's topic — read theory, watch 1-2 videos if needed, understand patterns</div>
+      </div>
+      <div class="time-block">
+        <div class="tb-time">💻 10:00 AM–1:00 PM</div>
+        <div class="tb-task">Solve 4–5 LeetCode problems of the day — NO looking at solutions for 30 mins per problem</div>
+      </div>
+      <div class="time-block">
+        <div class="tb-time">📓 6:00–7:30 PM</div>
+        <div class="tb-task">Review solutions, write pattern notes, revise yesterday's topic with 1-2 practice problems</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="strategy-box" style="margin-top:12px">
+    <h3>Weekend Schedule</h3>
+    <div class="time-grid">
+      <div class="time-block">
+        <div class="tb-time">Saturday AM</div>
+        <div class="tb-task">Revise the week's weakest topic with 3–4 additional problems</div>
+      </div>
+      <div class="time-block">
+        <div class="tb-time">Saturday PM</div>
+        <div class="tb-task">Mock OA (timed) — treat it like a real assessment, no pausing</div>
+      </div>
+      <div class="time-block">
+        <div class="tb-time">Sunday</div>
+        <div class="tb-task">Light revision, update notes, read 2–3 company-specific interview experiences</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="strategy-box" style="margin-top:12px">
+    <h3>Non-Negotiable Rules</h3>
+    <ul>
+      <li><span>Rule 1:</span> Always attempt a problem for at least 30 mins before looking at hints. Write a brute-force first, then optimize.</li>
+      <li><span>Rule 2:</span> For every problem, note down the pattern in a physical notebook — "What signal in the problem tells me to use this approach?"</li>
+      <li><span>Rule 3:</span> Code in Java only during practice (your primary language). Build muscle memory.</li>
+      <li><span>Rule 4:</span> After solving a problem, always analyze time and space complexity out loud. Interviewers will ask.</li>
+      <li><span>Rule 5:</span> Mock OAs are sacred — treat them as real tests. No breaks, no Google, timed strictly.</li>
+      <li><span>Rule 6:</span> CS Fundamentals (OS, DBMS, OOP, CN) are not optional — DEShaw, Tekion, BNY Mellon test them equally with DSA.</li>
+    </ul>
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ===== PHASE 1 ===== -->
+<div id="phase1">
+  <div class="phase-banner phase-1" data-phase="PHASE1">
+    <div class="phase-label">// Phase 1 · June 1–14</div>
+    <h2>FOUNDATION — ARRAYS, STRINGS, BINARY SEARCH, HASHING, BIT MANIPULATION</h2>
+    <p>Build the bedrock. Every company on your list tests these basics. No shortcuts. This phase alone covers 60% of all OA questions you'll face.</p>
+  </div>
+
+  <div id="w1" class="week-header">WEEK 1 — June 1–7 · Arrays, Strings, Two Pointers, Sliding Window, Math</div>
+
+  <!-- Day 1 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">01</div>
+      <div class="day-date">SUN, JUNE 1</div>
+      <div class="day-topic">Arrays — Prefix Sum, Kadane's, Subarray Problems</div>
+      <div class="day-tags"><span class="tag">Arrays</span><span class="tag t-green">Foundation</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Prefix sum array — build it, use it for range sum in O(1)</li>
+          <li>Kadane's algorithm — maximum subarray sum; understand why it works</li>
+          <li>Difference array — range update in O(1)</li>
+          <li>Two-pointer approach on sorted arrays</li>
+          <li>Dutch National Flag (3-way partition)</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#53</div><div class="problem-name">Maximum Subarray (Kadane's)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#238</div><div class="problem-name">Product of Array Except Self (prefix + suffix)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#560</div><div class="problem-name">Subarray Sum Equals K (prefix + hashmap)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#724</div><div class="problem-name">Find Pivot Index</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#75</div><div class="problem-name">Sort Colors (DNF / two pointers)</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Key Pattern</strong>
+        Whenever you see "subarray sum" or "range sum", think prefix sum immediately. When you see "maximum/minimum subarray", think Kadane's. These two tools appear in DEShaw, Media.net, and BNY Mellon OAs repeatedly.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 2 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">02</div>
+      <div class="day-date">MON, JUNE 2</div>
+      <div class="day-topic">Arrays — Intervals, Merge, Scheduling, Greedy Setup</div>
+      <div class="day-tags"><span class="tag">Arrays</span><span class="tag">Intervals</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Interval merging — sort by start time, then greedily merge</li>
+          <li>Interval insertion — handle 5 cases: before, overlap-left, fully inside, overlap-right, after</li>
+          <li>Minimum meeting rooms — use min-heap of end times</li>
+          <li>Activity selection — greedy by earliest finish time</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#56</div><div class="problem-name">Merge Intervals</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#57</div><div class="problem-name">Insert Interval</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#435</div><div class="problem-name">Non-overlapping Intervals (activity selection)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#252</div><div class="problem-name">Meeting Rooms I</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#253</div><div class="problem-name">Meeting Rooms II (min-heap)</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Flexport Direct Connection</strong>
+        Flexport's OA has an interval scheduling problem: "find max profit from choosing at most K intervals for a single day." LC #253 (Meeting Rooms II) is the direct predecessor. Also appears in Wayfair, MakeMyTrip OAs.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 3 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">03</div>
+      <div class="day-date">TUE, JUNE 3</div>
+      <div class="day-topic">Strings — Sliding Window, Anagrams, Palindromes</div>
+      <div class="day-tags"><span class="tag">Strings</span><span class="tag">HashMap</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Character frequency counting with array[26] vs HashMap</li>
+          <li>Anagram detection — sorted strings or frequency maps</li>
+          <li>Palindrome checking — two pointers from center; Manacher's algorithm concept</li>
+          <li>String hashing for pattern matching (Rabin-Karp concept)</li>
+          <li>StringBuilder in Java — never concatenate strings in a loop</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#242</div><div class="problem-name">Valid Anagram</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#49</div><div class="problem-name">Group Anagrams</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#5</div><div class="problem-name">Longest Palindromic Substring</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#647</div><div class="problem-name">Palindromic Substrings (count)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#443</div><div class="problem-name">String Compression</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Key Pattern</strong>
+        DEShaw's OA included: "count substrings where sum of character values is divisible by substring length." This directly combines string iteration with modular arithmetic. After today, attempt this type of problem as a bonus challenge.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 4 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">04</div>
+      <div class="day-date">WED, JUNE 4</div>
+      <div class="day-topic">Two Pointers — Container Problems, k-Sum, Trapping Water</div>
+      <div class="day-tags"><span class="tag">Two Pointers</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Two-pointer on sorted array — when to move left vs right pointer</li>
+          <li>k-Sum reduction: reduce 3Sum to 2Sum; always fix one element</li>
+          <li>Container with most water — greedy: always move the shorter side</li>
+          <li>Trapping rainwater — precompute left_max[] and right_max[] arrays; or O(1) space two-pointer</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#11</div><div class="problem-name">Container With Most Water</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#42</div><div class="problem-name">Trapping Rain Water</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#15</div><div class="problem-name">3Sum</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#18</div><div class="problem-name">4Sum</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#167</div><div class="problem-name">Two Sum II (sorted array)</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Tekion Direct Connection</strong>
+        Tekion's interview literally asked "Trapping Rain Water" (#42). Master the O(1) space two-pointer solution — that's what impresses. The two pointers inward from both ends, tracking maxLeft and maxRight.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 5 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">05</div>
+      <div class="day-date">THU, JUNE 5</div>
+      <div class="day-topic">Sliding Window — Fixed, Variable Size, Frequency Conditions</div>
+      <div class="day-tags"><span class="tag">Sliding Window</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Fixed-size window — just add new element, subtract element going out</li>
+          <li>Variable-size window — expand right, shrink left when condition violated</li>
+          <li>At-most K distinct — use "exactly K = at-most K minus at-most K-1"</li>
+          <li>Minimum window substring — use two pointers + frequency map + formed counter</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#3</div><div class="problem-name">Longest Substring Without Repeating Characters</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#76</div><div class="problem-name">Minimum Window Substring</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#239</div><div class="problem-name">Sliding Window Maximum (deque)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#424</div><div class="problem-name">Longest Repeating Character Replacement</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#567</div><div class="problem-name">Permutation in String</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Key Pattern</strong>
+        Sliding window appears in almost every OA. The signal: "longest/shortest subarray/substring with some constraint." Master the template: right pointer expands, left pointer shrinks when constraint violated. #76 is a must-know hard problem.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 6 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">06</div>
+      <div class="day-date">FRI, JUNE 6</div>
+      <div class="day-topic">Math — Modular Arithmetic, GCD, Number Theory, Fast Exponentiation</div>
+      <div class="day-tags"><span class="tag">Math</span><span class="tag">Number Theory</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Modular arithmetic: (a+b)%m, (a*b)%m, (a-b+m)%m — why we need +m for subtraction</li>
+          <li>GCD via Euclidean algorithm; LCM = a*b/GCD(a,b)</li>
+          <li>Sieve of Eratosthenes for primes up to N</li>
+          <li>Fast exponentiation (binary exponentiation) — O(log n) power</li>
+          <li>MOD = 1e9+7 — understand why this prime is used</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#204</div><div class="problem-name">Count Primes (Sieve)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#50</div><div class="problem-name">Pow(x, n) — fast exponentiation</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#268</div><div class="problem-name">Missing Number</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#9</div><div class="problem-name">Palindrome Number</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#1979</div><div class="problem-name">Find Greatest Common Divisor of Array</div><div class="problem-diff diff-E">Easy</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Media.net + DEShaw Connection</strong>
+        Media.net OA had a problem requiring understanding of XJ[i]'s binary representation to determine jump ranges — combining Fibonacci-style DP with binary/math properties. DEShaw has aptitude with number theory. These require modular arithmetic fluency.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 7 — Revision + Mini Mock -->
+  <div class="day-card revision">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">07</div>
+      <div class="day-date">SAT, JUNE 7</div>
+      <div class="day-topic">REVISION + MINI MOCK — Week 1 Consolidation</div>
+      <div class="day-tags"><span class="tag t-rev">Revision</span><span class="tag t-mock">Mini Mock</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="mock-box">
+        <strong>🕐 Mini Mock OA — 90 Minutes, No Hints</strong>
+        <ul>
+          <li>Problem 1: LC #416 Partition Equal Subset Sum (Medium — uses prefix sum + DP intro)</li>
+          <li>Problem 2: LC #11 Container With Most Water (Medium — two pointers)</li>
+          <li>Problem 3: LC #3 Longest Substring Without Repeating Characters (Medium — sliding window)</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">After Mock — Review Checklist</div>
+        <ul class="concept-list">
+          <li>Did you attempt brute force first before optimizing?</li>
+          <li>Did you analyze TC and SC for each solution?</li>
+          <li>Note down every pattern where you got stuck — that's your Week 2 weak area</li>
+          <li>Read 2 company OA experiences on LeetCode Discuss (pick Sprinklr or Media.net)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="w2" class="week-header">WEEK 2 — June 8–14 · Binary Search, Sorting, Hashing, Matrix, Bit Manipulation</div>
+
+  <!-- Day 8 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">08</div>
+      <div class="day-date">SUN, JUNE 8</div>
+      <div class="day-topic">Binary Search — Classic Forms, Rotated Array, 2D Search</div>
+      <div class="day-tags"><span class="tag">Binary Search</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Standard binary search template — lo=0, hi=n-1, mid=(lo+hi)/2 (avoid overflow: lo+(hi-lo)/2)</li>
+          <li>Finding first/last occurrence — adjust hi when found, don't return immediately</li>
+          <li>Searching in rotated sorted array — identify which half is sorted</li>
+          <li>Find peak element — move towards the larger neighbor</li>
+          <li>Search in 2D matrix — treat as 1D or use staircase search</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#704</div><div class="problem-name">Binary Search (classic template)</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#33</div><div class="problem-name">Search in Rotated Sorted Array</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#74</div><div class="problem-name">Search a 2D Matrix</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#153</div><div class="problem-name">Find Minimum in Rotated Sorted Array</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#162</div><div class="problem-name">Find Peak Element</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Media.net Direct Connection</strong>
+        Media.net OA Q1 was "Red Zone" — a binary search on answer problem. Tomorrow (Day 9) covers search space binary search, which is Media.net's exact Q1 pattern. Today's foundation must be solid first.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 9 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">09</div>
+      <div class="day-date">MON, JUNE 9</div>
+      <div class="day-topic">Binary Search — Search on Answer Space (Critical for Media.net, Samsung)</div>
+      <div class="day-tags"><span class="tag">Binary Search</span><span class="tag t-hard">Hard Level</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Binary search on answer: define a feasibility function check(mid), binary search on the answer range</li>
+          <li>Signal: "minimize the maximum" or "maximize the minimum" → always binary search on answer</li>
+          <li>Writing the check() function correctly — this is the hard part; think greedily</li>
+          <li>Monotonic function property — why binary search works on the answer space</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#875</div><div class="problem-name">Koko Eating Bananas (binary search on answer)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#1011</div><div class="problem-name">Capacity to Ship Packages Within D Days</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#410</div><div class="problem-name">Split Array Largest Sum (Tekion OA Q1!)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#1283</div><div class="problem-name">Find Smallest Divisor Given Threshold</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#2064</div><div class="problem-name">Minimum Colored Buckets (BS + greedy)</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Tekion + Media.net + Samsung Connection</strong>
+        #410 (Split Array Largest Sum) is literally Tekion's OA Q1. Koko Eating Bananas was mentioned in a Tekion interview. Samsung's OA problems often require binary search + recursion/backtracking. This is the single most important day in Week 2.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 10 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">10</div>
+      <div class="day-date">TUE, JUNE 10</div>
+      <div class="day-topic">Sorting Algorithms — Code from Scratch, Applications</div>
+      <div class="day-tags"><span class="tag">Sorting</span><span class="tag t-fund">CS Fundamentals</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Implement from Scratch (in Java)</div>
+        <ul class="concept-list">
+          <li><strong>Merge Sort</strong> — divide array in half, merge two sorted halves; O(n log n) always; stable</li>
+          <li><strong>Quick Sort</strong> — pick pivot, partition, recurse; O(n log n) avg, O(n²) worst; not stable</li>
+          <li><strong>Heap Sort</strong> — build max-heap, extract max repeatedly; O(n log n); in-place</li>
+          <li><strong>Counting Sort</strong> — when elements are in range [0, k]; O(n+k)</li>
+          <li>Why Merge Sort is used for LinkedList? (No random access → can't use Quick Sort efficiently)</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#912</div><div class="problem-name">Sort an Array (implement merge/quick sort)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#315</div><div class="problem-name">Count of Smaller Numbers After Self (merge sort)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#493</div><div class="problem-name">Reverse Pairs (merge sort + counting)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#148</div><div class="problem-name">Sort List (merge sort on linked list)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#791</div><div class="problem-name">Custom Sort String</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Interview Prep</strong>
+        DEShaw and Tekion both have MCQ/verbal questions on sorting: "What's the best sorting algorithm when the array is nearly sorted?" (Insertion Sort — O(n)). "Why is Merge Sort preferred for external sorting?" (Sequential access). Know these distinctions cold.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 11 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">11</div>
+      <div class="day-date">WED, JUNE 11</div>
+      <div class="day-topic">HashMaps & HashSets — Frequency, Grouping, Sliding Window Combos</div>
+      <div class="day-tags"><span class="tag">Hashing</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>HashMap operations in Java: put, get, getOrDefault, containsKey, entrySet</li>
+          <li>Frequency counting → group elements by frequency or property</li>
+          <li>Prefix sum + HashMap for subarray sum problems (seen in DEShaw)</li>
+          <li>LinkedHashMap for LRU cache; TreeMap for ordered keys</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#128</div><div class="problem-name">Longest Consecutive Sequence (HashSet)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#146</div><div class="problem-name">LRU Cache (HashMap + LinkedList)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#380</div><div class="problem-name">Insert Delete GetRandom O(1)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#525</div><div class="problem-name">Contiguous Array (prefix sum + hashmap)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#347</div><div class="problem-name">Top K Frequent Elements</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 LRU Cache — BNY Mellon Connection</strong>
+        BNY Mellon's interview explicitly asks about real-life implementations of data structures. LRU Cache is the canonical example — HashMap + DoublyLinkedList. #146 must be implemented from scratch. This also shows Java OOP fluency.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 12 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">12</div>
+      <div class="day-date">THU, JUNE 12</div>
+      <div class="day-topic">Matrix Problems — Spiral, Rotation, Islands Setup</div>
+      <div class="day-tags"><span class="tag">Matrix</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>In-place matrix rotation: transpose then reverse each row (or column)</li>
+          <li>Spiral traversal: four-pointer approach with boundaries</li>
+          <li>Search in sorted matrix: start from top-right corner (staircase elimination)</li>
+          <li>Game of Life: encode two-state changes in-place with bit tricks</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#54</div><div class="problem-name">Spiral Matrix</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#48</div><div class="problem-name">Rotate Image</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#73</div><div class="problem-name">Set Matrix Zeroes</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#240</div><div class="problem-name">Search a 2D Matrix II (staircase)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#289</div><div class="problem-name">Game of Life</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Key Pattern</strong>
+        Matrix problems test your ability to track state carefully. Flexport's chessboard knight problem is essentially a matrix + BFS problem. Practice thinking of matrices as graphs where each cell is a node connected to its neighbors.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 13 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">13</div>
+      <div class="day-date">FRI, JUNE 13</div>
+      <div class="day-topic">Bit Manipulation — XOR Tricks, Bit Masking (Media.net Q3 exact topic)</div>
+      <div class="day-tags"><span class="tag">Bit Manipulation</span><span class="tag t-hard">Hard Level</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>XOR properties: x^x=0, x^0=x, XOR is commutative and associative</li>
+          <li>Count set bits: n&(n-1) removes lowest set bit; Integer.bitCount() in Java</li>
+          <li>Check if power of 2: n>0 && (n&(n-1))==0</li>
+          <li>Bitmask for subsets: iterate from 0 to (1&lt;&lt;n)-1, check each bit</li>
+          <li>Media.net Q3 pattern: powers of 2 as coin weights, splitting = right-shifting</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#136</div><div class="problem-name">Single Number (XOR)</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#260</div><div class="problem-name">Single Number III (two distinct XOR)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#338</div><div class="problem-name">Counting Bits (DP + bit trick)</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#78</div><div class="problem-name">Subsets (bitmask enumeration)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#371</div><div class="problem-name">Sum of Two Integers (bit add)</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Media.net Q3 Direct Connection</strong>
+        Media.net OA Q3 involved "minimum number of operations to fill a knapsack with coins of power-of-2 weights, where an operation splits a coin in half." This is greedy + bit manipulation — a coin of weight 2^k = two coins of weight 2^(k-1). Think of it as binary representation of the target weight.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 14 — Mock OA -->
+  <div class="day-card mock">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">14</div>
+      <div class="day-date">SAT, JUNE 14</div>
+      <div class="day-topic">MOCK OA #1 — 2 Hours, Full Simulation</div>
+      <div class="day-tags"><span class="tag t-mock">MOCK OA</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="mock-box">
+        <strong>🎯 Mock OA #1 — Tekion / BNY Mellon Format</strong>
+        <ul>
+          <li>Set a 120-minute timer. Open a fresh IDE. No LeetCode hints tab open.</li>
+          <li>Problem 1 (Easy, 20 min): LC #128 Longest Consecutive Sequence</li>
+          <li>Problem 2 (Medium, 35 min): LC #410 Split Array Largest Sum (Binary Search)</li>
+          <li>Problem 3 (Medium, 35 min): LC #56 Merge Intervals</li>
+          <li>Problem 4 (Hard, 30 min): LC #76 Minimum Window Substring</li>
+          <li>After the timer: review all solutions, write time/space complexity for each</li>
+        </ul>
+      </div>
+      <div class="day-insight">
+        <strong>📊 Post-Mock Analysis</strong>
+        Score yourself: Easy=20pts, each Medium=30pts, Hard=40pts. Target: 100+ points to be on track for the ≥₹15 LPA companies. If below 80, add 30 extra mins of daily practice to Week 3.
+      </div>
+    </div>
+  </div>
+
+<!-- ===== PHASE 2 ===== -->
+  <div id="phase2">
+    <div class="phase-banner phase-2" data-phase="PHASE2">
+      <div class="phase-label">// Phase 2 · June 15–30</div>
+      <h2>CORE DATA STRUCTURES — LINKED LISTS, STACKS, TREES, HEAPS, TRIES</h2>
+      <p>This phase builds the structural intuition that separates 15 LPA candidates from 30+ LPA candidates. Recursion fluency is the gateway to everything here.</p>
+    </div>
+  </div>
+
+  <div id="w3" class="week-header">WEEK 3 — June 15–21 · Linked Lists, Stacks, Monotonic Structures, Queues</div>
+
+  <!-- Day 15 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">15</div>
+      <div class="day-date">SUN, JUNE 15</div>
+      <div class="day-topic">Linked Lists — Reversal, Cycle Detection, Merge</div>
+      <div class="day-tags"><span class="tag">Linked Lists</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Reversal: iterative (3-pointer: prev, curr, next) and recursive</li>
+          <li>Floyd's cycle detection: slow/fast pointers; finding cycle start</li>
+          <li>Finding middle: slow moves 1, fast moves 2 — when fast reaches end, slow is at middle</li>
+          <li>Merge two sorted lists: dummy node trick</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#206</div><div class="problem-name">Reverse Linked List (iterative + recursive)</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#21</div><div class="problem-name">Merge Two Sorted Lists</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#141</div><div class="problem-name">Linked List Cycle (Floyd's)</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#142</div><div class="problem-name">Linked List Cycle II (find start)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#876</div><div class="problem-name">Middle of Linked List</div><div class="problem-diff diff-E">Easy</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Key Pattern</strong>
+        In linked list problems, always draw the nodes with arrows. Cycle detection with Floyd's is a classic puzzle type — DEShaw uses puzzle-style CS questions. The mathematical proof (why slow and fast meet inside cycle) is worth understanding.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 16 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">16</div>
+      <div class="day-date">MON, JUNE 16</div>
+      <div class="day-topic">Linked Lists Advanced — Reverse Groups, Sort, LRU Implementation</div>
+      <div class="day-tags"><span class="tag">Linked Lists</span><span class="tag t-hard">Hard Level</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Reverse in groups of K: use iterative reversal with careful pointer management</li>
+          <li>Sort linked list: merge sort (most optimal for LL); NOT quicksort</li>
+          <li>LRU Cache: HashMap&lt;Integer, Node&gt; + DoublyLinkedList; get and put both O(1)</li>
+          <li>Remove duplicates from sorted LL — compare curr.val with curr.next.val</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#25</div><div class="problem-name">Reverse Nodes in K-Group</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#148</div><div class="problem-name">Sort List (merge sort on LL)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#146</div><div class="problem-name">LRU Cache (full implementation)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#82</div><div class="problem-name">Remove Duplicates from Sorted List II</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#23</div><div class="problem-name">Merge K Sorted Lists (heap or D&C)</div><div class="problem-diff diff-H">Hard</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 BNY Mellon Connection</strong>
+        BNY Mellon's interview had: "Implement a Comparator class" and asked about "real-life implementations of data structures." LRU Cache + #23 Merge K Sorted Lists (heap approach) directly demonstrate HashMap + PriorityQueue mastery. These are high-signal problems.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 17 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">17</div>
+      <div class="day-date">TUE, JUNE 17</div>
+      <div class="day-topic">Stacks — Classic Applications, Expression Evaluation, Nested Structures</div>
+      <div class="day-tags"><span class="tag">Stacks</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Valid parentheses: push opening brackets, pop on closing, check match</li>
+          <li>Min Stack: maintain a separate min-stack that tracks minimums at each state</li>
+          <li>Reverse Polish Notation: push numbers, pop two and apply operator on operator</li>
+          <li>Decode string: stack for current string and current count</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#20</div><div class="problem-name">Valid Parentheses</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#155</div><div class="problem-name">Min Stack</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#150</div><div class="problem-name">Evaluate Reverse Polish Notation</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#394</div><div class="problem-name">Decode String (nested structure)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#71</div><div class="problem-name">Simplify Path</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 18 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">18</div>
+      <div class="day-date">WED, JUNE 18</div>
+      <div class="day-topic">Monotonic Stack — Next Greater, Largest Rectangle, Stock Span</div>
+      <div class="day-tags"><span class="tag">Monotonic Stack</span><span class="tag t-hard">Hard Level</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Monotonic stack: maintains elements in increasing or decreasing order</li>
+          <li>Next Greater Element: pop from stack when current > stack top → the current is the NGE of top</li>
+          <li>Largest Rectangle in Histogram: use stack to track left boundaries; process right boundaries on pop</li>
+          <li>DEShaw OA: "largest subarray with at least K sum" — uses monotonic deque</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#496</div><div class="problem-name">Next Greater Element I</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#739</div><div class="problem-name">Daily Temperatures (monotonic stack)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#84</div><div class="problem-name">Largest Rectangle in Histogram</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#85</div><div class="problem-name">Maximal Rectangle (2D histogram)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#901</div><div class="problem-name">Online Stock Span</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 DEShaw Direct Connection</strong>
+        DEShaw's 2nd interview round asked: "Monotonic stack question: largest subarray with at least K sum." This is a deque/monotonic queue problem. #84 (Largest Rectangle in Histogram) is the canonical monotonic stack hard problem — mastering it unlocks the entire pattern family.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 19 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">19</div>
+      <div class="day-date">THU, JUNE 19</div>
+      <div class="day-topic">Queues, Deques, Priority Queues — Sliding Window Max, K Closest</div>
+      <div class="day-tags"><span class="tag">Queues</span><span class="tag">Priority Queue</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Java PriorityQueue: min-heap by default; for max-heap: (a,b) -> b-a</li>
+          <li>Sliding window maximum with Deque: O(n) instead of O(n log n)</li>
+          <li>K closest points to origin: max-heap of size K</li>
+          <li>Circular queue implementation from scratch</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#239</div><div class="problem-name">Sliding Window Maximum (deque)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#641</div><div class="problem-name">Design Circular Deque</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#973</div><div class="problem-name">K Closest Points to Origin</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#621</div><div class="problem-name">Task Scheduler (priority queue)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#295</div><div class="problem-name">Find Median from Data Stream (two heaps)</div><div class="problem-diff diff-H">Hard</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Sprinklr + Flexport Connection</strong>
+        Sprinklr's OA mentioned "Computer Lab" allocation — a priority queue problem. Flexport's interval scheduling (max profit, at most K intervals) benefits from priority queue sorting. #295 (Median from Stream) is a favorite at mid-to-hard level companies.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 20 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">20</div>
+      <div class="day-date">FRI, JUNE 20</div>
+      <div class="day-topic">Recursion & Backtracking — Foundation (Critical for Samsung)</div>
+      <div class="day-tags"><span class="tag">Recursion</span><span class="tag">Backtracking</span><span class="tag t-hard">Samsung</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Recursion = base case + trust the recursion: assume smaller subproblem works, build on it</li>
+          <li>Backtracking template: make choice → recurse → undo choice</li>
+          <li>Permutations vs Combinations: start index matters for combinations; no start index for permutations</li>
+          <li>Pruning: add conditions to avoid exploring invalid states early</li>
+          <li>Samsung OA: typically 1 hard backtracking + graph problem. Practice solving without time pressure first.</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#46</div><div class="problem-name">Permutations</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#78</div><div class="problem-name">Subsets</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#39</div><div class="problem-name">Combination Sum</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#79</div><div class="problem-name">Word Search (backtracking on matrix)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#51</div><div class="problem-name">N-Queens (classic backtracking)</div><div class="problem-diff diff-H">Hard</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Samsung Direct Connection</strong>
+        Samsung OA is 1 hard problem in 3 hours. It almost always involves: backtracking + BFS/DFS on a grid or graph. Flexport interview had "knight tour" which is backtracking. N-Queens (#51) is the gold-standard backtracking problem — solve it until it feels natural.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 21 — Mock -->
+  <div class="day-card mock">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">21</div>
+      <div class="day-date">SAT, JUNE 21</div>
+      <div class="day-topic">MOCK OA #2 — Sprinklr / DEShaw Style</div>
+      <div class="day-tags"><span class="tag t-mock">MOCK OA</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="mock-box">
+        <strong>🎯 Mock OA #2 — DEShaw Format (90 Minutes)</strong>
+        <ul>
+          <li>Aptitude (15 min): Solve 6 quick logical reasoning / quantitative problems on paper</li>
+          <li>Problem 1 (Medium, 30 min): LC #84 Largest Rectangle in Histogram</li>
+          <li>Problem 2 (Hard, 45 min): LC #85 Maximal Rectangle OR LC #239 Sliding Window Max</li>
+          <li>After mock: write out the OOP/OS/DBMS MCQs you'd struggle with — study those gaps</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Sunday (June 22) — Rest + Light Review</div>
+        <ul class="concept-list">
+          <li>Review all notes from Weeks 1–3. Identify your 3 weakest patterns.</li>
+          <li>Read 3 company interview experiences on GFG/LeetCode (focus on DEShaw)</li>
+          <li>Do NOT code today — let your brain consolidate</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="w4" class="week-header">WEEK 4 — June 22–30 · Trees, BST, Heaps, Tries</div>
+
+  <!-- Day 22 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">22</div>
+      <div class="day-date">MON, JUNE 23</div>
+      <div class="day-topic">Binary Trees — All Traversals (DFS + BFS), Level Order</div>
+      <div class="day-tags"><span class="tag">Trees</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>DFS traversals: inorder (left-root-right), preorder (root-left-right), postorder (left-right-root)</li>
+          <li>BFS / Level-order: use a Queue; add left and right children for each node dequeued</li>
+          <li>Iterative inorder: use explicit stack to simulate recursion</li>
+          <li>Zigzag level order: alternate left-to-right and right-to-left using deque</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#94</div><div class="problem-name">Binary Tree Inorder Traversal (recursive + iterative)</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#102</div><div class="problem-name">Binary Tree Level Order Traversal</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#103</div><div class="problem-name">Binary Tree Zigzag Level Order Traversal</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#199</div><div class="problem-name">Binary Tree Right Side View</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#114</div><div class="problem-name">Flatten Binary Tree to Linked List</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 23 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">23</div>
+      <div class="day-date">TUE, JUNE 24</div>
+      <div class="day-topic">BST — Validation, Search, Insert, Delete, Kth Smallest</div>
+      <div class="day-tags"><span class="tag">BST</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>BST property: left subtree < root < right subtree (for ALL nodes, not just children)</li>
+          <li>Inorder traversal of BST = sorted order — this fact unlocks many problems</li>
+          <li>Deletion in BST: 3 cases — leaf, one child, two children (replace with inorder successor)</li>
+          <li>Lowest Common Ancestor in BST: the first node where paths diverge</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#98</div><div class="problem-name">Validate Binary Search Tree</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#230</div><div class="problem-name">Kth Smallest Element in BST</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#235</div><div class="problem-name">Lowest Common Ancestor of BST</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#450</div><div class="problem-name">Delete Node in BST</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#538</div><div class="problem-name">Convert BST to Greater Tree</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 24 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">24</div>
+      <div class="day-date">WED, JUNE 25</div>
+      <div class="day-topic">Tree Recursion — Diameter, Path Sum, LCA, Depth Problems</div>
+      <div class="day-tags"><span class="tag">Trees</span><span class="tag">Recursion</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Return value trick: when your function needs to return something to parent AND track a global max</li>
+          <li>Diameter: max(left_depth + right_depth) at any node; track with global variable</li>
+          <li>Path sum: subtract target as you go down; base case: leaf node with val == remaining</li>
+          <li>LCA general: if both targets found in same subtree, that's the LCA</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#104</div><div class="problem-name">Maximum Depth of Binary Tree</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#543</div><div class="problem-name">Diameter of Binary Tree</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#112</div><div class="problem-name">Path Sum</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#236</div><div class="problem-name">Lowest Common Ancestor (general)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#124</div><div class="problem-name">Binary Tree Maximum Path Sum</div><div class="problem-diff diff-H">Hard</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Key Pattern</strong>
+        #124 (Max Path Sum) is the king of tree recursion problems. It combines the "return something to parent + track global max" pattern. Samsung, Media.net, and DEShaw all use trees with this return-and-track pattern.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 25 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">25</div>
+      <div class="day-date">THU, JUNE 26</div>
+      <div class="day-topic">Heaps / Priority Queue — K-way problems, Median Stream, Scheduling</div>
+      <div class="day-tags"><span class="tag">Heaps</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Min-heap: smallest element at top; max-heap: largest at top (negate values in Java)</li>
+          <li>"K largest": use min-heap of size K — pop when size > K</li>
+          <li>"K smallest": use max-heap of size K — pop when size > K</li>
+          <li>Median of stream: two heaps — max-heap for lower half, min-heap for upper half</li>
+          <li>Merge K sorted lists: use min-heap of (value, list_index, element_index)</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#215</div><div class="problem-name">Kth Largest Element in Array</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#295</div><div class="problem-name">Find Median from Data Stream</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#23</div><div class="problem-name">Merge K Sorted Lists</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#767</div><div class="problem-name">Reorganize String (max-heap greedy)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#621</div><div class="problem-name">Task Scheduler</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 26 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">26</div>
+      <div class="day-date">FRI, JUNE 27</div>
+      <div class="day-topic">Tries — Autocomplete, Word Search, Prefix Matching</div>
+      <div class="day-tags"><span class="tag">Tries</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Trie node: children[26] array OR HashMap&lt;Character, TrieNode&gt;; boolean isEnd</li>
+          <li>Insert: create nodes for each character; mark last as isEnd=true</li>
+          <li>Search: traverse path; if any character missing → word not in trie</li>
+          <li>StartsWith (prefix): same as search but return true even if isEnd=false</li>
+          <li>Wildcard search ('.'): at each '.', try all 26 children recursively</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#208</div><div class="problem-name">Implement Trie (Prefix Tree)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#211</div><div class="problem-name">Design Add and Search Words (wildcard)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#212</div><div class="problem-name">Word Search II (Trie + backtracking)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#648</div><div class="problem-name">Replace Words</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#1268</div><div class="problem-name">Search Suggestions System (Trie + autocomplete)</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 DEShaw Direct Connection</strong>
+        DEShaw's interview had a "Search Suggestion" system design/DSA hybrid — suggest URLs based on search history. This is exactly a Trie problem. Samsung also occasionally tests Trie-based word search. #1268 is your closest real-world prep.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 27-28 Revision -->
+  <div class="day-card revision">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">27–28</div>
+      <div class="day-date">SAT–SUN, JUNE 28–29</div>
+      <div class="day-topic">Phase 2 Deep Revision + Hard Problems Practice</div>
+      <div class="day-tags"><span class="tag t-rev">Revision</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Saturday — Hard Problems Blitz</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#297</div><div class="problem-name">Serialize and Deserialize Binary Tree</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#105</div><div class="problem-name">Construct Tree from Preorder + Inorder</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#460</div><div class="problem-name">LFU Cache</div><div class="problem-diff diff-H">Hard</div></div>
+        </div>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Sunday — Samsung Specific Practice</div>
+        <ul class="concept-list">
+          <li>Open GitHub: s-kachroo/SamsungPractice — solve 2-3 problems from the question bank</li>
+          <li>Time yourself: 3 hours per problem; this is the Samsung OA format</li>
+          <li>Focus on problems involving: grid traversal + backtracking, BFS with states</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 30 — Mock -->
+  <div class="day-card mock">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">30</div>
+      <div class="day-date">MON, JUNE 30</div>
+      <div class="day-topic">MOCK OA #3 — Media.net Format (3 Hard Problems, 90 min)</div>
+      <div class="day-tags"><span class="tag t-mock">MOCK OA</span><span class="tag t-hard">Elite Level</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="mock-box">
+        <strong>🎯 Mock OA #3 — Media.net Format</strong>
+        <ul>
+          <li>90 minutes strictly. Proctored mindset — no second tabs.</li>
+          <li>Problem 1 (30 min): LC #1011 Capacity to Ship (Binary Search on Answer)</li>
+          <li>Problem 2 (35 min): LC #474 Ones and Zeroes (DP + Bitmask concept)</li>
+          <li>Problem 3 (25 min): LC #338 Counting Bits + solve the "coin splitting" variant: given target T, coins are powers of 2, find min splits to make exactly T</li>
+          <li>Goal: At least 2/3 problems with full test cases passing</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+<!-- ===== PHASE 3 ===== -->
+  <div id="phase3">
+    <div class="phase-banner phase-3" data-phase="PHASE3">
+      <div class="phase-label">// Phase 3 · July 1–14</div>
+      <h2>ADVANCED ALGORITHMS — GRAPHS, DYNAMIC PROGRAMMING, GREEDY</h2>
+      <p>This is where DEShaw, Media.net, Sprinklr, and Flexport are won or lost. Graphs and DP are the hardest and most frequently tested topics at elite tier. Give them maximum respect.</p>
+    </div>
+  </div>
+
+  <div id="w5" class="week-header">WEEK 5 — July 1–7 · Graphs — BFS, DFS, Shortest Path, Union Find</div>
+
+  <!-- Day 31 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">31</div>
+      <div class="day-date">WED, JULY 1</div>
+      <div class="day-topic">Graphs — BFS, Connected Components, Multi-Source BFS</div>
+      <div class="day-tags"><span class="tag">Graphs</span><span class="tag">BFS</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Graph representation: adjacency list (HashMap&lt;Integer, List&lt;Integer&gt;&gt;) vs adjacency matrix</li>
+          <li>BFS template: queue + visited set; level-by-level expansion</li>
+          <li>Multi-source BFS: add ALL sources to queue first, then BFS — find min distance from any source</li>
+          <li>When to use BFS: shortest path in unweighted graph; level-order problems</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#200</div><div class="problem-name">Number of Islands (BFS or DFS)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#994</div><div class="problem-name">Rotting Oranges (multi-source BFS)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#127</div><div class="problem-name">Word Ladder (BFS on string graph)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#1091</div><div class="problem-name">Shortest Path in Binary Matrix</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#417</div><div class="problem-name">Pacific Atlantic Water Flow (multi-source)</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Flexport Direct Connection</strong>
+        Flexport OA Q3: "find shortest distance from every node to the closest node in the cycle of a graph." This is multi-source BFS from all cycle nodes simultaneously. #994 (Rotting Oranges) is the exact same pattern. Master it.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 32 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">32</div>
+      <div class="day-date">THU, JULY 2</div>
+      <div class="day-topic">Graphs — DFS, Flood Fill, Topological Sort</div>
+      <div class="day-tags"><span class="tag">Graphs</span><span class="tag">DFS</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>DFS on graph: visited[] array to prevent revisiting; recursive and iterative (explicit stack)</li>
+          <li>Cycle detection in directed graph: use 3-color marking (white/gray/black)</li>
+          <li>Topological sort: DFS post-order OR BFS Kahn's algorithm (remove zero in-degree nodes)</li>
+          <li>Course schedule pattern: if cycle exists → impossible; else topo sort gives order</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#207</div><div class="problem-name">Course Schedule (cycle detection, directed)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#210</div><div class="problem-name">Course Schedule II (topological sort)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#130</div><div class="problem-name">Surrounded Regions (DFS from border)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#695</div><div class="problem-name">Max Area of Island</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#802</div><div class="problem-name">Find Eventual Safe States</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 33 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">33</div>
+      <div class="day-date">FRI, JULY 3</div>
+      <div class="day-topic">Graphs — Shortest Path: Dijkstra, Bellman-Ford</div>
+      <div class="day-tags"><span class="tag">Graphs</span><span class="tag">Dijkstra</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Dijkstra: min-heap of (distance, node); greedy — always process closest unvisited node; O((V+E)logV)</li>
+          <li>Dijkstra only works with non-negative weights</li>
+          <li>Bellman-Ford: relax all edges V-1 times; detects negative cycles; O(VE)</li>
+          <li>Modified Dijkstra: state = (cost, node, extra_info) — when multiple constraints exist</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#743</div><div class="problem-name">Network Delay Time (classic Dijkstra)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#787</div><div class="problem-name">Cheapest Flights Within K Stops (Bellman-Ford variant)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#1514</div><div class="problem-name">Path with Maximum Probability (Dijkstra with max)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#1631</div><div class="problem-name">Path With Minimum Effort</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#778</div><div class="problem-name">Swim in Rising Water (binary search + BFS)</div><div class="problem-diff diff-H">Hard</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 34 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">34</div>
+      <div class="day-date">SAT, JULY 4</div>
+      <div class="day-topic">Graphs — Union Find (DSU): Connectivity, Redundant Connections</div>
+      <div class="day-tags"><span class="tag">Graphs</span><span class="tag">Union Find</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>DSU: parent[] array; find(x) with path compression; union(x,y) with rank</li>
+          <li>Detect cycle in undirected graph: if find(u) == find(v) before union → cycle</li>
+          <li>Kruskal's MST: sort edges by weight, greedily add if no cycle (use DSU)</li>
+          <li>Connected components: count how many distinct roots exist in DSU</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#684</div><div class="problem-name">Redundant Connection (DSU cycle detection)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#547</div><div class="problem-name">Number of Provinces (DSU or DFS)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#990</div><div class="problem-name">Satisfiability of Equality Equations</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#1202</div><div class="problem-name">Smallest String with Swaps</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#399</div><div class="problem-name">Evaluate Division (weighted DSU)</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 35 — Samsung Mock -->
+  <div class="day-card mock">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">35</div>
+      <div class="day-date">SUN, JULY 5</div>
+      <div class="day-topic">MOCK OA #4 — Samsung Format (1 Hard Problem, 3 Hours)</div>
+      <div class="day-tags"><span class="tag t-mock">MOCK OA</span><span class="tag t-hard">Samsung</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="mock-box">
+        <strong>🎯 Samsung 3-Hour Single Problem Simulation</strong>
+        <ul>
+          <li>Set a 3-hour timer. Choose ONE of these and solve fully:</li>
+          <li>Option A: LC #212 Word Search II (Trie + Backtracking on Grid)</li>
+          <li>Option B: From s-kachroo/SamsungPractice — pick the "maze" or "robot" type problem</li>
+          <li>You MUST pass all test cases to "qualify." Write edge cases yourself and test them.</li>
+          <li>Samsung OA note: you cannot transfer time between questions; optimize fully within the time.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Days 36-37 — Advanced Graphs -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">36–37</div>
+      <div class="day-date">MON–TUE, JULY 6–7</div>
+      <div class="day-topic">Advanced Graphs — Bridges, SCC, Bipartite, Graph DP</div>
+      <div class="day-tags"><span class="tag">Graphs</span><span class="tag t-hard">Advanced</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Day 36 — Bipartite, SCC, Bridges</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#785</div><div class="problem-name">Is Graph Bipartite? (2-coloring with BFS)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#1192</div><div class="problem-name">Critical Connections (Bridges — Tarjan's)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#310</div><div class="problem-name">Minimum Height Trees (topological on tree)</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Day 37 — Media.net Graph Interview Prep</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#1334</div><div class="problem-name">Find City Fewest Neighbors (Floyd-Warshall)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#332</div><div class="problem-name">Reconstruct Itinerary (Euler path — Hierholzer's)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#2203</div><div class="problem-name">Minimum Weighted Subgraph with Required Paths</div><div class="problem-diff diff-H">Hard</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Media.net Direct Connection</strong>
+        Media.net's interview had: "Given undirected unweighted connected graph (N,M) with K special nodes, find pair of special nodes where connecting them changes distance from node 1 to N the least." This requires BFS from node 1, node N, and all special nodes simultaneously — multi-source BFS + shortest path comparison. Prepare this type of problem.
+      </div>
+    </div>
+  </div>
+
+  <div id="w6" class="week-header">WEEK 6 — July 8–14 · Dynamic Programming (All Patterns)</div>
+
+  <!-- Day 38 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">38</div>
+      <div class="day-date">WED, JULY 8</div>
+      <div class="day-topic">DP — 1D: House Robber, Climbing Stairs, Jump Game, Decode Ways</div>
+      <div class="day-tags"><span class="tag">DP</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>DP = identify state + recurrence + base case + order of computation</li>
+          <li>Top-down (memoization): recursion + cache; Bottom-up (tabulation): fill table iteratively</li>
+          <li>Space optimization: when dp[i] depends only on dp[i-1] and dp[i-2] → use two variables</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#70</div><div class="problem-name">Climbing Stairs (Fibonacci DP)</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#198</div><div class="problem-name">House Robber</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#213</div><div class="problem-name">House Robber II (circular)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#55</div><div class="problem-name">Jump Game (greedy/DP)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#91</div><div class="problem-name">Decode Ways (1D DP with conditions)</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 39 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">39</div>
+      <div class="day-date">THU, JULY 9</div>
+      <div class="day-topic">DP — Knapsack: 0/1, Unbounded, Subset Sum, Partition</div>
+      <div class="day-tags"><span class="tag">DP</span><span class="tag t-hard">DEShaw</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>0/1 Knapsack: dp[i][w] = max(dp[i-1][w], dp[i-1][w-wt[i]] + val[i])</li>
+          <li>Unbounded Knapsack: items can be reused; iterate weight in forward direction</li>
+          <li>Subset sum: boolean DP — can we reach target using subset of array?</li>
+          <li>Partition Equal Subset Sum: subset sum where target = totalSum/2</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#416</div><div class="problem-name">Partition Equal Subset Sum</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#494</div><div class="problem-name">Target Sum (0/1 knapsack variant)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#518</div><div class="problem-name">Coin Change II (unbounded knapsack)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#474</div><div class="problem-name">Ones and Zeroes (2D knapsack)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#322</div><div class="problem-name">Coin Change (min coins — unbounded)</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 DEShaw + Media.net Connection</strong>
+        DEShaw's OA has a "standard DP question" in Round 1. Media.net Q2 involved DP + Bitmask ("Omega Primes"). Knapsack is the most fundamental DP pattern. Know all 4 variants (0/1, unbounded, subset sum, 2D) cold — they appear as base patterns in harder problems.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 40 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">40</div>
+      <div class="day-date">FRI, JULY 10</div>
+      <div class="day-topic">DP — Strings: LCS, LIS, Edit Distance, Wildcard Matching</div>
+      <div class="day-tags"><span class="tag">DP</span><span class="tag">Strings</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>LCS (Longest Common Subsequence): 2D DP; dp[i][j] = dp[i-1][j-1]+1 if match, else max(dp[i-1][j], dp[i][j-1])</li>
+          <li>LIS (Longest Increasing Subsequence): O(n²) DP; O(n log n) with patience sorting</li>
+          <li>Edit Distance: dp[i][j] = min(insert, delete, replace)</li>
+          <li>Wildcard Matching: '?' matches one char; '*' matches any sequence</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#1143</div><div class="problem-name">Longest Common Subsequence</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#300</div><div class="problem-name">Longest Increasing Subsequence</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#72</div><div class="problem-name">Edit Distance</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#115</div><div class="problem-name">Distinct Subsequences</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#44</div><div class="problem-name">Wildcard Matching</div><div class="problem-diff diff-H">Hard</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 41 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">41</div>
+      <div class="day-date">SAT, JULY 11</div>
+      <div class="day-topic">DP — Stock Problems (State Machine), Grid DP</div>
+      <div class="day-tags"><span class="tag">DP</span><span class="tag">State Machine</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Stock problems: states = (holding, not_holding, cooldown); transitions between states</li>
+          <li>With transaction limit: state = (day, transactions_left, holding) → 3D DP</li>
+          <li>Grid DP: dp[i][j] depends on dp[i-1][j] and dp[i][j-1] (unique paths); or dp[i-1][j-1] etc.</li>
+          <li>Obstacle grid: if obstacle, dp[i][j] = 0</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#121</div><div class="problem-name">Best Time to Buy and Sell Stock I</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#123</div><div class="problem-name">Best Time to Buy and Sell Stock III (2 transactions)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#309</div><div class="problem-name">Best Time with Cooldown (state machine)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#62</div><div class="problem-name">Unique Paths (grid DP)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#64</div><div class="problem-name">Minimum Path Sum</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 42 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">42</div>
+      <div class="day-date">SUN, JULY 12</div>
+      <div class="day-topic">DP — Interval/Palindrome DP, Bitmask DP</div>
+      <div class="day-tags"><span class="tag">DP</span><span class="tag t-hard">Hard Level</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Interval DP: dp[i][j] = optimal answer for subarray/substring [i..j]; fill by increasing length</li>
+          <li>Palindrome DP: dp[i][j] = is s[i..j] a palindrome? = (s[i]==s[j] && dp[i+1][j-1])</li>
+          <li>Bitmask DP: state = bitmask of visited items; for N≤20 items</li>
+          <li>TSP (Traveling Salesman): dp[mask][node] = min cost to visit all in mask, ending at node</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#516</div><div class="problem-name">Longest Palindromic Subsequence (interval DP)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#1039</div><div class="problem-name">Minimum Score Triangulation of Polygon</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#847</div><div class="problem-name">Shortest Path Visiting All Nodes (bitmask DP)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#1411</div><div class="problem-name">Number of Ways to Paint N × 3 Grid (bitmask)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#132</div><div class="problem-name">Palindrome Partitioning II</div><div class="problem-diff diff-H">Hard</div></div>
+        </div>
+      </div>
+      <div class="day-insight">
+        <strong>🎯 Media.net Q2 Connection</strong>
+        Media.net OA Q2 was "Omega Primes" — DP + Bitmask. The recursion + memoization approach gave TLE; needed iterative DP. This is exactly the bitmask DP + bottom-up pattern. #847 uses the same state space thinking.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 43-44 -->
+  <div class="day-card mock">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">43–44</div>
+      <div class="day-date">MON–TUE, JULY 13–14</div>
+      <div class="day-topic">DP Hard Practice + MOCK OA #5 — DEShaw Format</div>
+      <div class="day-tags"><span class="tag t-mock">MOCK OA</span><span class="tag t-hard">DEShaw</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Day 43 — Hard DP Practice</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#188</div><div class="problem-name">Best Time to Buy and Sell Stock IV (K transactions)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#312</div><div class="problem-name">Burst Balloons (interval DP)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#1235</div><div class="problem-name">Maximum Profit in Job Scheduling (DP + binary search)</div><div class="problem-diff diff-H">Hard</div></div>
+        </div>
+      </div>
+      <div class="mock-box">
+        <strong>🎯 Mock OA #5 — DEShaw Format (90 min)</strong>
+        <ul>
+          <li>15 min: Solve 6 aptitude + MCQ-style questions on paper (OS/DBMS/OOP concepts)</li>
+          <li>30 min: LC #300 Longest Increasing Subsequence (Medium — you MUST pass all test cases with O(n log n))</li>
+          <li>45 min: LC #312 Burst Balloons (Hard — interval DP)</li>
+          <li>After: Evaluate strictly — DEShaw cutoff is typically 1.5/2 problems fully solved</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+<!-- ===== PHASE 4 ===== -->
+  <div id="phase4">
+    <div class="phase-banner phase-4" data-phase="PHASE4">
+      <div class="phase-label">// Phase 4 · July 15–31</div>
+      <h2>FINALS — GREEDY, CS FUNDAMENTALS, COMPANY-SPECIFIC SIMULATION</h2>
+      <p>Exam mode. Every day is either skill-building or simulation. By now your DSA base is set — this phase adds the CS depth and company-specific sharpening that converts "good" candidates into selected ones.</p>
+    </div>
+  </div>
+
+  <div id="w7" class="week-header">WEEK 7 — July 15–21 · Greedy, OOP, OS, DBMS, Computer Networks</div>
+
+  <!-- Day 45 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">45</div>
+      <div class="day-date">WED, JULY 15</div>
+      <div class="day-topic">Greedy Algorithms — When & Why, Interval Scheduling, Jump Games</div>
+      <div class="day-tags"><span class="tag">Greedy</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Learn</div>
+        <ul class="concept-list">
+          <li>Greedy: make locally optimal choice at each step; prove correctness by exchange argument</li>
+          <li>Signal for greedy: when you need to "maximize/minimize some count/cost with choices"</li>
+          <li>Activity selection: sort by finish time, pick earliest finishing non-overlapping</li>
+          <li>Greedy vs DP: if greedy choice never needs to be undone → greedy; else → DP</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Problems to Solve Today</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#455</div><div class="problem-name">Assign Cookies</div><div class="problem-diff diff-E">Easy</div></div>
+          <div class="problem-item"><div class="problem-num">#435</div><div class="problem-name">Non-overlapping Intervals</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#45</div><div class="problem-name">Jump Game II (minimum jumps)</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#763</div><div class="problem-name">Partition Labels</div><div class="problem-diff diff-M">Med</div></div>
+          <div class="problem-item"><div class="problem-num">#134</div><div class="problem-name">Gas Station</div><div class="problem-diff diff-M">Med</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 46 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">46</div>
+      <div class="day-date">THU, JULY 16</div>
+      <div class="day-topic">OOP in Java — Deep Dive (DEShaw, Tekion, BNY Mellon MCQs)</div>
+      <div class="day-tags"><span class="tag t-fund">CS Fundamentals</span><span class="tag">OOP</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Master These Concepts</div>
+        <ul class="concept-list">
+          <li><strong>4 Pillars:</strong> Encapsulation (private fields + getters/setters), Abstraction (hide implementation), Inheritance (extends), Polymorphism (compile-time: overloading; runtime: overriding)</li>
+          <li><strong>Abstract class vs Interface:</strong> Abstract = partial implementation, single inheritance; Interface = contract, multiple inheritance allowed</li>
+          <li><strong>SOLID Principles:</strong> Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, Dependency Inversion</li>
+          <li><strong>Design Patterns:</strong> Singleton (private constructor + static instance), Factory (centralized creation), Observer (event-driven), Strategy (interchangeable algorithms)</li>
+          <li><strong>Java specifics:</strong> HashMap O(1) avg, O(n) worst; ArrayList O(1) get, O(n) insert; final/finally/finalize difference</li>
+          <li><strong>BNY Mellon asked:</strong> Implement Comparator (functional interface, compare method); runtime polymorphism in action</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Practice Tasks</div>
+        <ul class="concept-list">
+          <li>Implement Singleton pattern in Java (3 ways: eager, lazy, enum)</li>
+          <li>Write a custom Comparator to sort students by GPA descending, then name ascending</li>
+          <li>Design an LRU Cache class using OOP principles (HashMap + DoublyLinkedList) — from scratch</li>
+          <li>Answer out loud: "What's the difference between == and .equals() in Java?"</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 47 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">47</div>
+      <div class="day-date">FRI, JULY 17</div>
+      <div class="day-topic">Operating Systems — Processes, Threads, Scheduling, Deadlock, Memory</div>
+      <div class="day-tags"><span class="tag t-fund">CS Fundamentals</span><span class="tag">OS</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Topics to Master</div>
+        <ul class="concept-list">
+          <li><strong>Process vs Thread:</strong> Process = isolated memory space; Thread = shared memory within process; Context switching overhead: process &gt; thread</li>
+          <li><strong>Scheduling Algorithms:</strong> FCFS (non-preemptive, convoy effect), SJF (shortest first, starvation), Round Robin (time quantum, preemptive), Priority Scheduling</li>
+          <li><strong>Deadlock:</strong> 4 conditions (Mutual Exclusion, Hold & Wait, No Preemption, Circular Wait); Prevention (break one condition); Detection (resource allocation graph)</li>
+          <li><strong>Memory Management:</strong> Paging (fixed-size frames), Segmentation (variable-size), Virtual Memory, Page Replacement (FIFO, LRU, Optimal)</li>
+          <li><strong>Synchronization:</strong> Mutex (binary semaphore), Semaphore, Monitor; Race condition; Critical section</li>
+          <li><strong>AMD will ask:</strong> What's the difference between process and thread? Explain virtual memory.</li>
+          <li><strong>DEShaw will ask:</strong> What scheduling algorithm does Linux use? (CFS — Completely Fair Scheduler). What is thrashing?</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 48 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">48</div>
+      <div class="day-date">SAT, JULY 18</div>
+      <div class="day-topic">DBMS + SQL — Normalization, ACID, Joins, Indexes, Query Optimization</div>
+      <div class="day-tags"><span class="tag t-fund">CS Fundamentals</span><span class="tag">DBMS</span><span class="tag">SQL</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Concepts to Master</div>
+        <ul class="concept-list">
+          <li><strong>ACID:</strong> Atomicity (all or nothing), Consistency (DB stays valid), Isolation (transactions don't interfere), Durability (committed data persists)</li>
+          <li><strong>Normalization:</strong> 1NF (atomic values), 2NF (no partial dependency), 3NF (no transitive dependency), BCNF</li>
+          <li><strong>Joins:</strong> INNER (matching rows only), LEFT (all left + matched right), RIGHT, FULL OUTER, CROSS, SELF JOIN</li>
+          <li><strong>Indexing:</strong> B-tree index for range queries; Hash index for equality; Clustered vs non-clustered; When NOT to index (small tables, high write)</li>
+          <li><strong>BNY Mellon asked:</strong> "Sort results of SELECT without ORDER BY" → use subquery with ROW_NUMBER() or use ROWNUM in Oracle</li>
+          <li><strong>SQL functions:</strong> GROUP BY, HAVING, window functions (ROW_NUMBER, RANK, PARTITION BY), CTEs</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">SQL Problems (HackerRank SQL Track)</div>
+        <ul class="concept-list">
+          <li>Complete "Advanced Join" section on HackerRank SQL track</li>
+          <li>Write: Find 2nd highest salary without using LIMIT (use subquery or dense_rank)</li>
+          <li>Write: Find employees who earn more than their manager</li>
+          <li>Write: Count students in each department with more than 5 students</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 49 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">49</div>
+      <div class="day-date">SUN, JULY 19</div>
+      <div class="day-topic">Computer Networks — OSI, TCP/IP, HTTP, DNS, REST APIs</div>
+      <div class="day-tags"><span class="tag t-fund">CS Fundamentals</span><span class="tag">Networking</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Topics to Master</div>
+        <ul class="concept-list">
+          <li><strong>OSI Layers:</strong> 7 layers — Physical, Data Link, Network, Transport, Session, Presentation, Application. "Please Do Not Throw Sausage Pizza Away"</li>
+          <li><strong>TCP vs UDP:</strong> TCP = reliable, ordered, connection-oriented (3-way handshake); UDP = fast, unreliable, connectionless (used for video streaming, DNS)</li>
+          <li><strong>HTTP Methods:</strong> GET (read), POST (create), PUT (full update), PATCH (partial update), DELETE</li>
+          <li><strong>Status Codes:</strong> 2xx Success, 3xx Redirect, 4xx Client Error (404 Not Found, 401 Unauthorized, 403 Forbidden), 5xx Server Error</li>
+          <li><strong>DNS:</strong> Resolves domain names to IP addresses; recursive vs iterative resolution</li>
+          <li><strong>REST API (Flexport OA):</strong> Stateless, resource-based URLs, JSON body, proper status codes. Practice: given an API endpoint, fetch paginated data and aggregate results</li>
+          <li><strong>From your projects:</strong> You've used AWS API Gateway — explain REST principles from your own experience. Interviewers love project-based answers.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 50 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">50</div>
+      <div class="day-date">MON, JULY 20</div>
+      <div class="day-topic">CS Fundamentals Drill — MCQ Simulation (DEShaw + Tekion)</div>
+      <div class="day-tags"><span class="tag t-fund">CS Fundamentals</span><span class="tag t-mock">Drill</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">20-Question MCQ Blitz (time yourself: 20 mins)</div>
+        <ul class="concept-list">
+          <li>What is the time complexity of HashMap.get() in Java? → O(1) avg, O(n) worst</li>
+          <li>Which sorting algorithm is used by Java's Arrays.sort() for primitives? → Dual-pivot Quicksort</li>
+          <li>What is a deadlock? Name the 4 Coffman conditions.</li>
+          <li>What is the difference between stack and heap memory in Java?</li>
+          <li>What is the difference between abstract class and interface in Java 8+?</li>
+          <li>What is normalization? What problem does 3NF solve?</li>
+          <li>What is a clustered index? How many can a table have? → Only one</li>
+          <li>What is the output of: System.out.println(1 + "2" + 3)?  → "123"</li>
+          <li>What is method hiding vs method overriding?</li>
+          <li>Explain the difference between synchronized and volatile in Java.</li>
+          <li>What is connection pooling? Why is it important in production systems?</li>
+          <li>What is the difference between TCP 3-way handshake and 4-way termination?</li>
+          <li>What happens when you type a URL in the browser? (Full flow answer)</li>
+          <li>What is CSRF? How do you prevent it?</li>
+          <li>What is eventual consistency? How is it different from strong consistency?</li>
+          <li>Solve: Find duplicate in array of n+1 integers [1..n] in O(1) space → Floyd's cycle detection</li>
+          <li>What's the difference between process scheduling: FCFS vs SJF vs RR?</li>
+          <li>What is a foreign key? What is a composite primary key?</li>
+          <li>What is a self-balancing BST? Name two. → AVL Tree, Red-Black Tree</li>
+          <li>What is the difference between mutex and semaphore?</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 51 — Full Mock -->
+  <div class="day-card mock">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">51</div>
+      <div class="day-date">TUE, JULY 21</div>
+      <div class="day-topic">MOCK OA #6 — BNY Mellon Format (2 Hours, 4 Problems)</div>
+      <div class="day-tags"><span class="tag t-mock">MOCK OA</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="mock-box">
+        <strong>🎯 Mock OA #6 — BNY Mellon HackerEarth Format</strong>
+        <ul>
+          <li>120 minutes. NO hints. Code in Java.</li>
+          <li>Problem 1 — Easy (15 min): LC #200 Number of Islands</li>
+          <li>Problem 2 — Medium (30 min): LC #102 Binary Tree Level Order Traversal (with variation)</li>
+          <li>Problem 3 — Medium (35 min): LC #416 Partition Equal Subset Sum</li>
+          <li>Problem 4 — Hard (40 min): LC #84 Largest Rectangle in Histogram</li>
+          <li>Key goal: Complete at least Easy + both Mediums. Hard is bonus. Speed matters for shortlisting.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="w8" class="week-header">WEEK 8 — July 22–31 · Company-Specific Simulation, Final Mocks, Behavioral Prep</div>
+
+  <!-- Day 52 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">52</div>
+      <div class="day-date">WED, JULY 22</div>
+      <div class="day-topic">REST API Practice — Flexport OA Q4 Pattern</div>
+      <div class="day-tags"><span class="tag">REST API</span><span class="tag t-hard">Flexport</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Flexport OA Q4 Pattern — What to Expect</div>
+        <ul class="concept-list">
+          <li>You are given a REST API endpoint (e.g., paginated GET endpoint returning JSON)</li>
+          <li>You must fetch ALL pages of data, process/aggregate results, and output a final answer</li>
+          <li>In Java: use HttpURLConnection or OkHttp; parse JSON manually or with org.json</li>
+          <li>Key skills: handle pagination (loop until no "nextPage"), error handling (check status code), JSON parsing</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Practice Tasks</div>
+        <ul class="concept-list">
+          <li>Write Java code to fetch paginated data from a mock API (use jsonplaceholder.typicode.com)</li>
+          <li>Aggregate: sum of all "userId" values across all pages; find user with most posts</li>
+          <li>Practice with HackerRank's REST API challenges in your profile</li>
+          <li>From your C-Cell project: you have REST API experience with Spring Boot — articulate the GET/POST/DELETE pattern</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 53 -->
+  <div class="day-card mock">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">53</div>
+      <div class="day-date">THU, JULY 23</div>
+      <div class="day-topic">MOCK OA #7 — Flexport Format (4 Problems + REST, 120 min)</div>
+      <div class="day-tags"><span class="tag t-mock">MOCK OA</span><span class="tag t-hard">Flexport</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="mock-box">
+        <strong>🎯 Mock OA #7 — Flexport 4-Problem Format</strong>
+        <ul>
+          <li>120 minutes. 4 problems.</li>
+          <li>Problem 1 (25 min): LC #11 Container with Most Water (Array/Greedy)</li>
+          <li>Problem 2 (30 min): LC #253 Meeting Rooms II (Interval Scheduling)</li>
+          <li>Problem 3 (35 min): Graph problem — LC #743 Network Delay Time (Dijkstra)</li>
+          <li>Problem 4 (30 min): Write Java code to fetch posts from https://jsonplaceholder.typicode.com/posts (100 posts), find the userId with the most posts</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 54 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">54</div>
+      <div class="day-date">FRI, JULY 24</div>
+      <div class="day-topic">Samsung-Specific Practice Day — 3-Hour Hard Problem</div>
+      <div class="day-tags"><span class="tag t-hard">Samsung</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Samsung OA Unique Rules — Know These Cold</div>
+        <ul class="concept-list">
+          <li>1 problem, 3 hours, max 5 submissions (unlimited compilations)</li>
+          <li>Must pass ALL 10 test cases — partial credit doesn't advance you</li>
+          <li>No IDE autocomplete — use the Samsung online editor; know your Java syntax by heart</li>
+          <li>Common problem types: robot simulation on grid, coloring/graph traversal, maze solving with rules</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Today's 3-Hour Problem</div>
+        <ul class="concept-list">
+          <li>Open: github.com/s-kachroo/SamsungPractice</li>
+          <li>Pick "Kim and Its Refrigerators" or "Bead Escape" (actual Samsung OA problems)</li>
+          <li>Solve completely. Write ALL edge cases. Test against at least 5 custom test cases.</li>
+          <li>If stuck after 90 min: read a hint, then solve — don't waste the practice day</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 55 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">55</div>
+      <div class="day-date">SAT, JULY 25</div>
+      <div class="day-topic">Low-Level Design Practice — OOP Design (Tekion, Flipkart, Wayfair)</div>
+      <div class="day-tags"><span class="tag">LLD</span><span class="tag">OOP Design</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">LLD Problems to Design</div>
+        <ul class="concept-list">
+          <li><strong>Design a Parking Lot:</strong> Classes: ParkingLot, ParkingFloor, ParkingSpot, Vehicle, Ticket; apply OOP principles</li>
+          <li><strong>Design a Library Management System:</strong> Book, Member, Librarian, Reservation; SOLID principles</li>
+          <li><strong>Tekion asked:</strong> Design a Button component (think OOP — Variant enum, Size enum, OnClickListener interface)</li>
+          <li><strong>Flipkart Machine Coding:</strong> Design an in-memory key-value store with TTL (expiry) — HashMap + PriorityQueue</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Practice Task (2 hours)</div>
+        <ul class="concept-list">
+          <li>Code a full Parking Lot system in Java — all classes, no frameworks</li>
+          <li>Use: ParkingLotFactory (Factory pattern), Observer for notifications, Strategy for pricing</li>
+          <li>Write unit tests (even simple ones) to show test-driven thinking</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 56 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">56</div>
+      <div class="day-date">SUN, JULY 26</div>
+      <div class="day-topic">Behavioral Interview Prep — Your Projects, STAR Method</div>
+      <div class="day-tags"><span class="tag t-fund">Behavioral</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Prepare Answers for These Questions (STAR method: Situation → Task → Action → Result)</div>
+        <ul class="concept-list">
+          <li>"Tell me about C-Cell — why 50ms latency? How did you achieve it?" (Spring Boot tuning, connection pooling, Redis caching)</li>
+          <li>"Describe a technical challenge you faced in your Transit Booking System." (Concurrent seat allocation — race condition → solved with distributed lock/Redis)</li>
+          <li>"How did you handle 1000 concurrent users during Desportivos?" (Firebase real-time sync, FCM for push)</li>
+          <li>"Why did you use TensorFlow Lite in EmoCam instead of a cloud API?" (On-device inference = no latency, no network dependency, privacy)</li>
+          <li>"Tell me about a time you led a cross-functional team." (TEDxLNMIIT — logistics + content + speaker curation)</li>
+          <li>"What's your biggest technical failure and what did you learn?"</li>
+        </ul>
+      </div>
+      <div class="day-insight">
+        <strong>💡 Your Strongest Cards</strong>
+        For Park+ (Backend SDE), your Spring Boot + AWS + Redis + 3000-user production system is a DIRECT match. Lead with C-Cell + Transit Booking System. For Media.net SRE (₹14.5L), your AWS Lambda + deployment experience is exactly what they want. Always frame answers around scale numbers.
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 57 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">57</div>
+      <div class="day-date">MON, JULY 27</div>
+      <div class="day-topic">Puzzles + Brain Teasers — DEShaw & BNY Mellon Pattern</div>
+      <div class="day-tags"><span class="tag">Puzzles</span><span class="tag t-hard">DEShaw</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Classic Puzzles from InterviewBit (DEShaw picks from here)</div>
+        <ul class="concept-list">
+          <li><strong>100 Floors 2 Eggs Problem:</strong> Minimize worst-case drops. Answer: 14 drops (triangular numbers). Think: after k drops, you can cover k(k+1)/2 floors.</li>
+          <li><strong>25 Horses Race:</strong> Find top 3 fastest horses with minimum races. Answer: 7 races. (5 group races, 1 qualifier race, 1 final race)</li>
+          <li><strong>Water Jug Problem:</strong> 3L and 5L jug, measure exactly 4L. Use BFS/state space.</li>
+          <li><strong>Blue Eyes Problem:</strong> Classic induction puzzle. Reason through carefully — this tests logical rigor.</li>
+          <li><strong>Burning Rope:</strong> 2 ropes each burn in 60 minutes, measure 45 minutes. (Light both ends of rope 1 + one end of rope 2 simultaneously)</li>
+          <li><strong>Chessboard Knight:</strong> Can a knight visit all squares? (Flexport interview question!) Yes if n>=4, m>=4 for open tour — the interviewer expected a mathematical observation.</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Practice</div>
+        <ul class="concept-list">
+          <li>Solve all 5 puzzles above completely — write out the reasoning step by step</li>
+          <li>Practice verbalizing your thought process — DEShaw interviewers value "thinking out loud"</li>
+          <li>Read 5 more puzzles on GeeksforGeeks "Puzzles" section</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 58-59 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">58–59</div>
+      <div class="day-date">TUE–WED, JULY 28–29</div>
+      <div class="day-topic">Weak Areas Deep Dive + Hard Problems Blitz</div>
+      <div class="day-tags"><span class="tag t-rev">Revision</span><span class="tag t-hard">Hard Level</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="day-section">
+        <div class="day-section-title">Day 58 — Identify & Fix Weak Areas</div>
+        <ul class="concept-list">
+          <li>Review ALL 7 mock OA scores; identify the 2 topics with lowest performance</li>
+          <li>Spend 4 hours on those 2 topics — re-read concepts, solve 3-4 more problems each</li>
+          <li>Do NOT try to learn new topics — deepen existing knowledge only</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Day 59 — Hard Problems Blitz (pick 3)</div>
+        <div class="problem-list">
+          <div class="problem-item"><div class="problem-num">#23</div><div class="problem-name">Merge K Sorted Lists</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#297</div><div class="problem-name">Serialize and Deserialize Binary Tree</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#4</div><div class="problem-name">Median of Two Sorted Arrays (binary search)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#1235</div><div class="problem-name">Max Profit in Job Scheduling (DP + BS)</div><div class="problem-diff diff-H">Hard</div></div>
+          <div class="problem-item"><div class="problem-num">#140</div><div class="problem-name">Word Break II (backtracking + memo)</div><div class="problem-diff diff-H">Hard</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Day 60-61 — Final Mocks -->
+  <div class="day-card mock">
+    <div class="day-header" onclick="toggle(this)">
+      <div class="day-num">60–61</div>
+      <div class="day-date">THU–FRI, JULY 30–31</div>
+      <div class="day-topic">FINAL MOCK OA #8 + Confidence Day</div>
+      <div class="day-tags"><span class="tag t-mock">FINAL MOCK</span></div>
+      <div class="expand-icon">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="mock-box">
+        <strong>🎯 FINAL Mock OA #8 — Mixed Company Format (150 min)</strong>
+        <ul>
+          <li>This is your FINAL simulation. Treat it as a real OA. Get a good night's sleep before.</li>
+          <li>Problem 1 — Easy (20 min): Any LC Easy (warm up)</li>
+          <li>Problem 2 — Medium (35 min): LC #253 Meeting Rooms II or #215 Kth Largest</li>
+          <li>Problem 3 — Medium-Hard (40 min): LC #1235 Max Profit in Job Scheduling</li>
+          <li>Problem 4 — Hard (55 min): LC #84 Largest Rectangle in Histogram OR LC #23 Merge K Sorted Lists</li>
+          <li>Target: Score 80+ on a 120-point scale (1E=15, 2M=30ea, 1H=45)</li>
+        </ul>
+      </div>
+      <div class="day-section">
+        <div class="day-section-title">Day 61 — Confidence Day (No New Problems)</div>
+        <ul class="concept-list">
+          <li>Re-solve your 5 favorite problems that you know perfectly — build confidence</li>
+          <li>Review your physical notebook of patterns — read through everything you've written</li>
+          <li>Prepare your interview introduction (2 minutes: name, college, 2 best projects, why this company)</li>
+          <li>Read 2-3 positive interview experiences from your target companies</li>
+          <li>Sleep 8 hours. You are ready.</li>
+        </ul>
+      </div>
+      <div class="day-insight">
+        <strong>🏆 Final Note</strong>
+        You have built real production systems (3000+ users), deployed to AWS, and worked with Redis, MySQL, Firebase. Most candidates at your stage only have toy projects. Walk into every interview knowing your projects are a genuine competitive advantage — especially for Park+, Media.net SRE, GoDaddy, and Wayfair. Your DSA will get you through the OA; your projects will close the offer.
+      </div>
+    </div>
+  </div>
+
+</main>
+</div>
+
+<script>
+/* ================================================================
+   PLANNER INTERACTIVE ENGINE
+   - Expand/collapse day cards
+   - Problem checkboxes with localStorage persistence
+   - Day-done toggle
+   - Live progress tracker (overall + per-phase)
+================================================================ */
+
+const STORAGE_KEY = 'praneel_planner_v1';
+
+/* ---------- helpers ---------- */
+function loadState() {
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; }
+  catch { return {}; }
+}
+function saveState(state) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+}
+
+/* ---------- expand/collapse ---------- */
+function toggle(header) {
+  const body = header.nextElementSibling;
+  const icon = header.querySelector('.expand-icon');
+  const isOpen = body.classList.contains('open');
+  body.classList.toggle('open', !isOpen);
+  icon.classList.toggle('open', !isOpen);
+}
+
+/* ---------- assign stable IDs ---------- */
+function assignIds() {
+  // Each problem-item gets data-pid="p{n}"
+  document.querySelectorAll('.problem-item').forEach((item, i) => {
+    if (!item.dataset.pid) item.dataset.pid = 'p' + i;
+  });
+  // Each day-card gets data-did="d{n}"
+  document.querySelectorAll('.day-card').forEach((card, i) => {
+    if (!card.dataset.did) card.dataset.did = 'd' + i;
+  });
+}
+
+/* ---------- inject checkboxes into problem-items ---------- */
+function injectProblemCheckboxes(state) {
+  document.querySelectorAll('.problem-item').forEach(item => {
+    // avoid double-inject
+    if (item.querySelector('.problem-checkbox')) return;
+    const pid = item.dataset.pid;
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.className = 'problem-checkbox';
+    cb.id = 'cb-' + pid;
+    cb.checked = !!state['prob_' + pid];
+    if (cb.checked) item.classList.add('solved');
+
+    cb.addEventListener('change', e => {
+      e.stopPropagation();
+      const st = loadState();
+      st['prob_' + pid] = cb.checked;
+      saveState(st);
+      item.classList.toggle('solved', cb.checked);
+      updateProgress();
+    });
+
+    // Insert as first child (before problem-num)
+    item.insertBefore(cb, item.firstChild);
+  });
+}
+
+/* ---------- inject day-done buttons ---------- */
+function injectDayDoneButtons(state) {
+  document.querySelectorAll('.day-card').forEach(card => {
+    const body = card.querySelector('.day-body');
+    if (!body || body.querySelector('.day-done-btn')) return;
+    const did = card.dataset.did;
+    const isDone = !!state['day_' + did];
+
+    const btn = document.createElement('button');
+    btn.className = 'day-done-btn' + (isDone ? ' done' : '');
+    btn.innerHTML = '<span class="day-done-check"></span> Mark Day Complete';
+
+    if (isDone) card.classList.add('day-completed');
+
+    btn.addEventListener('click', () => {
+      const st = loadState();
+      const nowDone = !btn.classList.contains('done');
+      st['day_' + did] = nowDone;
+      saveState(st);
+      btn.classList.toggle('done', nowDone);
+      card.classList.toggle('day-completed', nowDone);
+      btn.innerHTML = '<span class="day-done-check"></span> ' + (nowDone ? 'Day Completed ✓' : 'Mark Day Complete');
+      updateProgress();
+    });
+
+    body.appendChild(btn);
+  });
+}
+
+/* ---------- progress computation ---------- */
+function phaseProblems(phaseId) {
+  // collect all problem-items inside a phase section
+  // phases are delimited by phase banners; we use the DOM order
+  const allCards = Array.from(document.querySelectorAll('.day-card'));
+  const phaseSections = {
+    1: ['phase1'],
+    2: ['phase2'],
+    3: ['phase3'],
+    4: ['phase4'],
+  };
+  // Find the phase container element and gather cards inside it
+  // Since cards aren't strictly nested, we rely on document order between phase anchors
+  const phaseEl = document.getElementById('phase' + phaseId);
+  if (!phaseEl) return { total: 0, solved: 0, dayTotal: 0, dayDone: 0 };
+
+  // find next phase element for boundary
+  const nextPhaseEl = document.getElementById('phase' + (phaseId + 1));
+
+  const phaseProbs = [];
+  const phaseDays = [];
+  document.querySelectorAll('.problem-item, .day-card').forEach(el => {
+    const pos = phaseEl.compareDocumentPosition(el);
+    const after = pos & Node.DOCUMENT_POSITION_FOLLOWING;
+    const before = nextPhaseEl ? (nextPhaseEl.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_PRECEDING) : true;
+    if (after && before) {
+      if (el.classList.contains('problem-item')) phaseProbs.push(el);
+      if (el.classList.contains('day-card')) phaseDays.push(el);
+    }
+  });
+
+  const state = loadState();
+  const solved = phaseProbs.filter(p => state['prob_' + p.dataset.pid]).length;
+  const dayDone = phaseDays.filter(d => state['day_' + d.dataset.did]).length;
+  return { total: phaseProbs.length, solved, dayTotal: phaseDays.length, dayDone };
+}
+
+function updateProgress() {
+  const state = loadState();
+  const allProbs = document.querySelectorAll('.problem-item');
+  const allDays = document.querySelectorAll('.day-card');
+  const totalProbs = allProbs.length;
+  const totalDays = allDays.length;
+  const solvedProbs = Array.from(allProbs).filter(p => state['prob_' + p.dataset.pid]).length;
+  const doneDays = Array.from(allDays).filter(d => state['day_' + d.dataset.did]).length;
+
+  const probPct = totalProbs ? Math.round((solvedProbs / totalProbs) * 100) : 0;
+  const dayPct = totalDays ? Math.round((doneDays / totalDays) * 100) : 0;
+
+  // main bars
+  el('bar-problems').style.width = probPct + '%';
+  el('pct-problems').textContent = probPct + '%';
+  el('bar-days').style.width = dayPct + '%';
+  el('pct-days').textContent = dayPct + '%';
+
+  // sidebar mini bar (use problems pct)
+  el('sp-bar').style.width = probPct + '%';
+  el('sp-solved').textContent = solvedProbs;
+  el('sp-total').textContent = totalProbs;
+
+  // update header stat
+  el('total-problems-stat').textContent = totalProbs;
+
+  // per-phase
+  [1,2,3,4].forEach(p => {
+    const { total, solved } = phaseProblems(p);
+    const pct = total ? Math.round((solved/total)*100) : 0;
+    el('ps' + p + '-num').textContent = pct + '%';
+  });
+}
+
+function el(id) { return document.getElementById(id); }
+
+/* ---------- init ---------- */
+document.addEventListener('DOMContentLoaded', () => {
+  assignIds();
+  const state = loadState();
+  injectProblemCheckboxes(state);
+  injectDayDoneButtons(state);
+  updateProgress();
+});
+</script>
+</body>
+</html>
